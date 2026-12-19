@@ -1,0 +1,730 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "autoname": "field:order_number",
+ "creation": "2026-12-01 13:22:33.537765",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "order_tab",
+  "order_number",
+  "order_date",
+  "customer_number",
+  "is_guest",
+  "status",
+  "column_break_payment",
+  "payment_method_name",
+  "payment_state_name",
+  "payment_reference",
+  "column_break_shipping",
+  "shipping_method_name",
+  "notes_section",
+  "customer_comment",
+  "reject_reason",
+  "sync_error",
+  "status_error",
+  "sales_order_section",
+  "customer",
+  "customer_suggestions",
+  "create_customer",
+  "column_break_addresses",
+  "billing_address",
+  "shipping_address",
+  "comparison_section",
+  "comparison_html",
+  "items_section",
+  "items",
+  "shop_data_tab",
+  "shop_section",
+  "company_name",
+  "salutation",
+  "first_name",
+  "last_name",
+  "email",
+  "vat_ids",
+  "billing_address_column",
+  "billing_company",
+  "billing_department",
+  "billing_name",
+  "billing_street",
+  "billing_additional_line_1",
+  "billing_additional_line_2",
+  "billing_postal_code",
+  "billing_city",
+  "billing_country",
+  "billing_phone",
+  "shipping_address_column",
+  "shipping_company",
+  "shipping_department",
+  "shipping_name",
+  "shipping_street",
+  "shipping_additional_line_1",
+  "shipping_additional_line_2",
+  "shipping_postal_code",
+  "shipping_city",
+  "shipping_country",
+  "shipping_phone",
+  "totals_column",
+  "shipping_cost",
+  "shipping_tax",
+  "net_total",
+  "total_taxes",
+  "grand_total",
+  "technical_section",
+  "tax_status",
+  "payment_method",
+  "payment_state",
+  "payment_amount",
+  "paid_on",
+  "shipping_method",
+  "order_state",
+  "delivery_state",
+  "language",
+  "currency",
+  "column_break_ids",
+  "shopware_id",
+  "shop_customer_id",
+  "transaction_id",
+  "delivery_id",
+  "raw_order_section",
+  "raw_order"
+ ],
+ "fields": [
+  {
+   "fieldname": "order_tab",
+   "fieldtype": "Tab Break",
+   "label": "Shop Order"
+  },
+  {
+   "fieldname": "order_number",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Order Number",
+   "length": 255,
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "order_date",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Order Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "customer_number",
+   "fieldtype": "Data",
+   "label": "Customer Number in Shop",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_guest",
+   "fieldtype": "Check",
+   "label": "Guest",
+   "read_only": 1
+  },
+  {
+   "default": "New",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "New\nSales Order Created\nConfirmed\nCompleted\nRejected\nCancelled in Shop",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_payment",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_method_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Payment Method",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_state_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Payment State",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_reference",
+   "fieldtype": "Data",
+   "label": "Payment Reference",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_shipping",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shipping_method_name",
+   "fieldtype": "Data",
+   "label": "Shipping Method",
+   "read_only": 1
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "customer_comment",
+   "fieldtype": "Small Text",
+   "label": "Customer Comment",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.reject_reason",
+   "fieldname": "reject_reason",
+   "fieldtype": "Small Text",
+   "label": "Rejection Reason",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sync_error",
+   "fieldtype": "Small Text",
+   "label": "Sync Error",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status_error",
+   "fieldtype": "Small Text",
+   "label": "Status Transfer Error",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sales_order_section",
+   "fieldtype": "Section Break",
+   "label": "Map to ERPNext"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "read_only_depends_on": "eval:[\"Sales Order Created\", \"Confirmed\", \"Completed\"].includes(doc.status)"
+  },
+  {
+   "depends_on": "eval:!doc.customer && doc.status === \"New\"",
+   "fieldname": "customer_suggestions",
+   "fieldtype": "HTML",
+   "label": "Customer Suggestions"
+  },
+  {
+   "depends_on": "eval:!doc.customer && doc.status === \"New\"",
+   "fieldname": "create_customer",
+   "fieldtype": "Button",
+   "label": "Create Customer"
+  },
+  {
+   "fieldname": "column_break_addresses",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "If empty, it is created with the Sales Order.",
+   "fieldname": "billing_address",
+   "fieldtype": "Link",
+   "label": "Billing Address",
+   "options": "Address",
+   "read_only_depends_on": "eval:[\"Sales Order Created\", \"Confirmed\", \"Completed\"].includes(doc.status)",
+   "show_description_on_click": 1
+  },
+  {
+   "description": "If empty, it is created with the Sales Order.",
+   "fieldname": "shipping_address",
+   "fieldtype": "Link",
+   "label": "Shipping Address",
+   "options": "Address",
+   "read_only_depends_on": "eval:[\"Sales Order Created\", \"Confirmed\", \"Completed\"].includes(doc.status)",
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "comparison_section",
+   "fieldtype": "Section Break",
+   "label": "Comparison"
+  },
+  {
+   "fieldname": "comparison_html",
+   "fieldtype": "HTML",
+   "label": "Comparison"
+  },
+  {
+   "collapsible": 1,
+   "collapsible_depends_on": "eval:(doc.items || []).some((row) => row.type !== \"promotion\" && !row.item_code)",
+   "fieldname": "items_section",
+   "fieldtype": "Section Break",
+   "label": "Assign Items"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Items",
+   "options": "Shopware Order Item",
+   "read_only_depends_on": "eval:[\"Sales Order Created\", \"Confirmed\", \"Completed\"].includes(doc.status)"
+  },
+  {
+   "fieldname": "shop_data_tab",
+   "fieldtype": "Tab Break",
+   "label": "Shop Data"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "shop_section",
+   "fieldtype": "Section Break",
+   "label": "Order as Sent by the Shop"
+  },
+  {
+   "fieldname": "company_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Company Name",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "salutation",
+   "fieldtype": "Data",
+   "label": "Salutation",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Last Name",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "E-Mail",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "vat_ids",
+   "fieldtype": "Data",
+   "label": "VAT IDs",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_address_column",
+   "fieldtype": "Column Break",
+   "label": "Billing Address"
+  },
+  {
+   "fieldname": "billing_company",
+   "fieldtype": "Data",
+   "label": "Company Name",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_department",
+   "fieldtype": "Data",
+   "label": "Department",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_name",
+   "fieldtype": "Data",
+   "label": "Name",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_street",
+   "fieldtype": "Data",
+   "label": "Street",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_additional_line_1",
+   "fieldtype": "Data",
+   "label": "Additional Line 1",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_additional_line_2",
+   "fieldtype": "Data",
+   "label": "Additional Line 2",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_city",
+   "fieldtype": "Data",
+   "label": "City",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "description": "ISO code",
+   "fieldname": "billing_country",
+   "fieldtype": "Data",
+   "label": "Country",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_phone",
+   "fieldtype": "Data",
+   "label": "Phone",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "shipping_address_column",
+   "fieldtype": "Column Break",
+   "label": "Shipping Address"
+  },
+  {
+   "fieldname": "shipping_company",
+   "fieldtype": "Data",
+   "label": "Company Name",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "shipping_department",
+   "fieldtype": "Data",
+   "label": "Department",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "shipping_name",
+   "fieldtype": "Data",
+   "label": "Name",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "shipping_street",
+   "fieldtype": "Data",
+   "label": "Street",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "shipping_additional_line_1",
+   "fieldtype": "Data",
+   "label": "Additional Line 1",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "shipping_additional_line_2",
+   "fieldtype": "Data",
+   "label": "Additional Line 2",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "shipping_postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "shipping_city",
+   "fieldtype": "Data",
+   "label": "City",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "description": "ISO code",
+   "fieldname": "shipping_country",
+   "fieldtype": "Data",
+   "label": "Country",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "shipping_phone",
+   "fieldtype": "Data",
+   "label": "Phone",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "totals_column",
+   "fieldtype": "Column Break",
+   "label": "Totals"
+  },
+  {
+   "fieldname": "shipping_cost",
+   "fieldtype": "Currency",
+   "label": "Shipping Cost",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "shipping_tax",
+   "fieldtype": "Currency",
+   "label": "Shipping Tax",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "net_total",
+   "fieldtype": "Currency",
+   "label": "Net Total",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_taxes",
+   "fieldtype": "Currency",
+   "label": "Tax",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "grand_total",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Grand Total",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "technical_section",
+   "fieldtype": "Section Break",
+   "label": "Technical Data"
+  },
+  {
+   "fieldname": "tax_status",
+   "fieldtype": "Select",
+   "label": "Tax Status",
+   "options": "gross\nnet\ntax-free",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_method",
+   "fieldtype": "Data",
+   "label": "Payment Method Technical Name",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_state",
+   "fieldtype": "Data",
+   "label": "Payment State Technical Name",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_amount",
+   "fieldtype": "Currency",
+   "label": "Payment Amount",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "paid_on",
+   "fieldtype": "Datetime",
+   "label": "Paid On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "shipping_method",
+   "fieldtype": "Data",
+   "label": "Shipping Method Technical Name",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "order_state",
+   "fieldtype": "Data",
+   "label": "Order State",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "delivery_state",
+   "fieldtype": "Data",
+   "label": "Delivery State",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "description": "Locale code",
+   "fieldname": "language",
+   "fieldtype": "Data",
+   "label": "Language",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ids",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shopware_id",
+   "fieldtype": "Data",
+   "label": "Shopware ID",
+   "length": 255,
+   "read_only": 1,
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "shop_customer_id",
+   "fieldtype": "Data",
+   "label": "Shop Customer ID",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "transaction_id",
+   "fieldtype": "Data",
+   "label": "Transaction ID",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "fieldname": "delivery_id",
+   "fieldtype": "Data",
+   "label": "Delivery ID",
+   "length": 255,
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "raw_order_section",
+   "fieldtype": "Section Break",
+   "label": "Raw Order"
+  },
+  {
+   "fieldname": "raw_order",
+   "fieldtype": "JSON",
+   "label": "Raw Order",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "link_display_mode": "Search",
+ "links": [
+  {
+   "link_doctype": "Sales Order",
+   "link_fieldname": "custom_shopware_order"
+  },
+  {
+   "link_doctype": "Payment Entry",
+   "link_fieldname": "custom_shopware_order"
+  }
+ ],
+ "modified": "2026-12-11 21:19:48.329259",
+ "modified_by": "Administrator",
+ "module": "Shopware",
+ "name": "Shopware Order",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "company_name,last_name,email",
+ "sort_field": "order_date",
+ "sort_order": "DESC",
+ "states": [
+  {
+   "color": "Orange",
+   "title": "New"
+  },
+  {
+   "color": "Blue",
+   "title": "Sales Order Created"
+  },
+  {
+   "color": "Green",
+   "title": "Confirmed"
+  },
+  {
+   "color": "Gray",
+   "title": "Completed"
+  },
+  {
+   "color": "Red",
+   "title": "Rejected"
+  },
+  {
+   "color": "Red",
+   "title": "Cancelled in Shop"
+  }
+ ],
+ "track_changes": 1
+}

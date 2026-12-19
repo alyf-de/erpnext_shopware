@@ -5,277 +5,72 @@ app_description = "Shopware Integration for ERPNext"
 app_email = "hallo@alyf.de"
 app_license = "gpl-3.0"
 
-# Apps
-# ------------------
+required_apps = ["frappe/erpnext"]
 
-# required_apps = []
+docs_canonical_language = "de"
 
-# Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "erpnext_shopware",
-# 		"logo": "/assets/erpnext_shopware/logo.png",
-# 		"title": "ERPNext Shopware",
-# 		"route": "/erpnext_shopware",
-# 		"has_permission": "erpnext_shopware.api.permission.has_app_permission",
-# 	}
-# ]
+page_js = {"shopware-translation-overview": "public/js/translations.js"}
+doctype_js = {
+	"Item": ["public/js/translations.js", "public/js/item.js"],
+	"Shop Category": "public/js/translations.js",
+	"Shopware Cross-Selling Group": "public/js/translations.js",
+	"Item Attribute": ["public/js/translations.js", "public/js/item_attribute.js"],
+	"Sales Order": "public/js/sales_order.js",
+}
+doctype_list_js = {"Item": "public/js/item_list.js"}
 
-# The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
-# Manage Dock on a developer-mode site and press Export to App, and it is written to
-# `erpnext_shopware/dock/erpnext_shopware/erpnext_shopware.json` for git to carry. An app that ships none has no
-# rail: its sidebar gets a switcher in the header instead.
-#
-# A companion app, one that extends a host app rather than standing on its own, says so with
-# `mount_on` on that same record, and its entries are appended to the host's rail. Mounting keeps
-# the companion off the apps screen, so it takes precedence over any add_to_apps_screen above.
+after_install = "erpnext_shopware.shopware.install.make_custom_fields"
+after_migrate = "erpnext_shopware.shopware.install.make_custom_fields"
+before_tests = "erpnext_shopware.shopware.install.before_tests"
 
-# Includes in <head>
-# ------------------
+doc_events = {
+	"Sales Invoice": {
+		"before_validate": "erpnext_shopware.shopware.payment.allocate_advances",
+	},
+	"Item": {
+		"validate": [
+			"erpnext_shopware.shopware.item.validate_shop_images",
+			"erpnext_shopware.shopware.item.validate_shop_item",
+			"erpnext_shopware.shopware.item.validate_shop_properties",
+			"erpnext_shopware.shopware.item.validate_shop_cross_selling",
+		],
+		"before_save": "erpnext_shopware.shopware.item.set_shop_product_number",
+		"on_update": [
+			"erpnext_shopware.shopware.translation.update_translations",
+			"erpnext_shopware.shopware.item.mirror_shop_cross_selling",
+		],
+		"on_trash": "erpnext_shopware.shopware.translation.delete_translations",
+		"before_rename": "erpnext_shopware.shopware.translation.delete_translations_before_merge",
+	},
+	("Shop Category", "Shopware Cross-Selling Group"): {
+		"on_update": "erpnext_shopware.shopware.translation.update_translations",
+		"on_trash": "erpnext_shopware.shopware.translation.delete_translations",
+		"before_rename": "erpnext_shopware.shopware.translation.delete_translations_before_merge",
+	},
+	"Item Attribute": {
+		"validate": "erpnext_shopware.shopware.item_attribute.validate_values_in_use",
+		"on_update": [
+			"erpnext_shopware.shopware.item_attribute.carry_renamed_values",
+			"erpnext_shopware.shopware.translation.update_translations",
+		],
+		"on_trash": "erpnext_shopware.shopware.translation.delete_translations",
+		"before_rename": "erpnext_shopware.shopware.translation.delete_translations_before_merge",
+	},
+	("Sales Order", "Delivery Note", "Sales Invoice"): {
+		"before_validate": "erpnext_shopware.shopware.sales_order.ignore_pricing_rules",
+	},
+	"Sales Order": {
+		# before ERPNext's own check on the same `po_no`, whose message names a setting instead
+		"before_validate": "erpnext_shopware.shopware.sales_order.validate_single_sales_order",
+		"on_submit": "erpnext_shopware.shopware.payment.on_sales_order_submit",
+		# `on_change` also follows `db_set`, which is how ERPNext moves a Sales Order's status
+		"on_change": "erpnext_shopware.shopware.sales_order.on_sales_order_change",
+	},
+}
 
-# include js, css files in header of desk.html
-# app_include_css = "/assets/erpnext_shopware/css/erpnext_shopware.css"
-# app_include_js = "/assets/erpnext_shopware/js/erpnext_shopware.js"
+scheduler_events = {
+	# every wake-up of the scheduler, 4 minutes apart
+	"all": ["erpnext_shopware.shopware.schedule.run_due"],
+}
 
-# include js, css files in header of web template
-# web_include_css = "/assets/erpnext_shopware/css/erpnext_shopware.css"
-# web_include_js = "/assets/erpnext_shopware/js/erpnext_shopware.js"
-
-# include custom scss in every website theme (without file extension ".scss")
-# website_theme_scss = "erpnext_shopware/public/scss/website"
-
-# include js, css files in header of web form
-# webform_include_js = {"doctype": "public/js/doctype.js"}
-# webform_include_css = {"doctype": "public/css/doctype.css"}
-
-# include js in page
-# page_js = {"page" : "public/js/file.js"}
-
-# include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
-# doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
-# doctype_kanban_js = {"doctype" : "public/js/doctype_kanban.js"}
-# doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
-# doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
-
-# Svg Icons
-# ------------------
-# include app icons in desk
-# app_include_icons = "erpnext_shopware/public/icons.svg"
-
-# Home Pages
-# ----------
-
-# application home page (will override Website Settings)
-# home_page = "login"
-
-# website user home page (by Role)
-# role_home_page = {
-# 	"Role": "home_page"
-# }
-
-# Generators
-# ----------
-
-# automatically create page for each record of this doctype
-# website_generators = ["Web Page"]
-
-# automatically load and sync documents of this doctype from downstream apps
-# importable_doctypes = [doctype_1]
-
-# Jinja
-# ----------
-
-# add methods and filters to jinja environment
-# jinja = {
-# 	"methods": "erpnext_shopware.utils.jinja_methods",
-# 	"filters": "erpnext_shopware.utils.jinja_filters"
-# }
-
-# Installation
-# ------------
-
-# before_install = "erpnext_shopware.install.before_install"
-# after_install = "erpnext_shopware.install.after_install"
-
-# Uninstallation
-# ------------
-
-# before_uninstall = "erpnext_shopware.uninstall.before_uninstall"
-# after_uninstall = "erpnext_shopware.uninstall.after_uninstall"
-
-# Integration Setup
-# ------------------
-# To set up dependencies/integrations with other apps
-# Name of the app being installed is passed as an argument
-
-# before_app_install = "erpnext_shopware.utils.before_app_install"
-# after_app_install = "erpnext_shopware.utils.after_app_install"
-
-# Integration Cleanup
-# -------------------
-# To clean up dependencies/integrations with other apps
-# Name of the app being uninstalled is passed as an argument
-
-# before_app_uninstall = "erpnext_shopware.utils.before_app_uninstall"
-# after_app_uninstall = "erpnext_shopware.utils.after_app_uninstall"
-
-# Build
-# ------------------
-# To hook into the build process
-
-# after_build = "erpnext_shopware.build.after_build"
-
-# To hook into the build process of other apps
-# The list of apps being built is passed as an argument
-
-# after_app_build = "erpnext_shopware.build.after_app_build"
-
-# Desk Notifications
-# ------------------
-# See frappe.core.notifications.get_notification_config
-
-# notification_config = "erpnext_shopware.notifications.get_notification_config"
-
-# Awesome Bar
-# -----------
-# Extra search results: list of dicts with label, description, route, index.
-# route: ["List", "ToDo"], "/desk/docs/some/page", or "https://example.com"
-# awesomebar_search = ["erpnext_shopware.search.awesomebar_results"]
-
-# Permissions
-# -----------
-# Permissions evaluated in scripted ways
-
-# permission_query_conditions = {
-# 	"Event": "frappe.desk.doctype.event.event.get_permission_query_conditions",
-# }
-#
-# has_permission = {
-# 	"Event": "frappe.desk.doctype.event.event.has_permission",
-# }
-
-# Document Events
-# ---------------
-# Hook on document methods and events
-
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
-
-# Scheduled Tasks
-# ---------------
-
-# scheduler_events = {
-# 	"all": [
-# 		"erpnext_shopware.tasks.all"
-# 	],
-# 	"daily": [
-# 		"erpnext_shopware.tasks.daily"
-# 	],
-# 	"hourly": [
-# 		"erpnext_shopware.tasks.hourly"
-# 	],
-# 	"weekly": [
-# 		"erpnext_shopware.tasks.weekly"
-# 	],
-# 	"monthly": [
-# 		"erpnext_shopware.tasks.monthly"
-# 	],
-# }
-
-# Testing
-# -------
-
-# before_tests = "erpnext_shopware.install.before_tests"
-
-# Extend DocType Class
-# ------------------------------
-#
-# Specify custom mixins to extend the standard doctype controller.
-# extend_doctype_class = {
-# 	"Task": "erpnext_shopware.custom.task.CustomTaskMixin"
-# }
-
-# Overriding Methods
-# ------------------------------
-#
-# override_whitelisted_methods = {
-# 	"frappe.desk.doctype.event.event.get_events": "erpnext_shopware.event.get_events"
-# }
-#
-# each overriding function accepts a `data` argument;
-# generated from the base implementation of the doctype dashboard,
-# along with any modifications made in other Frappe apps
-# override_doctype_dashboards = {
-# 	"Task": "erpnext_shopware.task.get_dashboard_data"
-# }
-
-# exempt linked doctypes from being automatically cancelled
-#
-# auto_cancel_exempted_doctypes = ["Auto Repeat"]
-
-# Ignore links to specified DocTypes when deleting documents
-# -----------------------------------------------------------
-
-# ignore_links_on_delete = ["Communication", "ToDo"]
-
-# Request Events
-# ----------------
-# before_request = ["erpnext_shopware.utils.before_request"]
-# after_request = ["erpnext_shopware.utils.after_request"]
-
-# Job Events
-# ----------
-# before_job = ["erpnext_shopware.utils.before_job"]
-# after_job = ["erpnext_shopware.utils.after_job"]
-
-# User Data Protection
-# --------------------
-
-# user_data_fields = [
-# 	{
-# 		"doctype": "{doctype_1}",
-# 		"filter_by": "{filter_by}",
-# 		"redact_fields": ["{field_1}", "{field_2}"],
-# 		"partial": 1,
-# 	},
-# 	{
-# 		"doctype": "{doctype_2}",
-# 		"filter_by": "{filter_by}",
-# 		"partial": 1,
-# 	},
-# 	{
-# 		"doctype": "{doctype_3}",
-# 		"strict": False,
-# 	},
-# 	{
-# 		"doctype": "{doctype_4}"
-# 	}
-# ]
-
-# Authentication and authorization
-# --------------------------------
-
-# auth_hooks = [
-# 	"erpnext_shopware.auth.validate"
-# ]
-
-# on_social_login = "erpnext_shopware.auth.on_social_login"
-
-# Automatically update python controller files with type annotations for this app.
-# export_python_type_annotations = True
-
-# default_log_clearing_doctypes = {
-# 	"Logging DocType Name": 30  # days to retain logs
-# }
-
-# Translation
-# ------------
-# List of apps whose translatable strings should be excluded from this app's translations.
-# ignore_translatable_strings_from = []
-
+ignore_translatable_strings_from = ["frappe", "erpnext"]

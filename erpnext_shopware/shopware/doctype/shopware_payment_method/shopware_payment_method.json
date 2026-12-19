@@ -1,0 +1,64 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-01 13:01:27.185154",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "payment_method",
+  "paid_in_shop",
+  "payment_terms_template",
+  "mode_of_payment"
+ ],
+ "fields": [
+  {
+   "description": "Technical name in the shop, e.g. payment_invoicepayment",
+   "fieldname": "payment_method",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Payment Method",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "description": "A payment provider collects the money at checkout. Such orders are imported once paid or authorized.",
+   "fieldname": "paid_in_shop",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Paid in Shop"
+  },
+  {
+   "fieldname": "payment_terms_template",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Payment Terms Template",
+   "options": "Payment Terms Template"
+  },
+  {
+   "description": "For Paid in Shop: a paid order gets a Payment Entry into the default account of this Mode of Payment. Empty: no Payment Entry.",
+   "fieldname": "mode_of_payment",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Mode of Payment",
+   "options": "Mode of Payment"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-11 21:19:48.633941",
+ "modified_by": "Administrator",
+ "module": "Shopware",
+ "name": "Shopware Payment Method",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
