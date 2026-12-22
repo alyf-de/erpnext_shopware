@@ -1,0 +1,23 @@
+{
+ "creation": "2026-12-22 13:27:53.774835",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Item",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Item\", \"custom_shop_sync_error\", \"is\", \"set\"]]",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Shop Item Transfer Errors",
+ "modified": "2026-12-22 13:27:53.776456",
+ "modified_by": "Administrator",
+ "module": "Shopware",
+ "name": "Shop Item Transfer Errors",
+ "owner": "Administrator",
+ "report_function": "Sum",
+ "show_full_number": 0,
+ "show_percentage_stats": 0,
+ "stats_time_interval": "Daily",
+ "type": "Document Type"
+}

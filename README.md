@@ -1,8 +1,12 @@
+<img src="erpnext_shopware/public/images/erpnext-shopware-logo.svg" alt="ERPNext Shopware" width="96" height="96">
+
 ### ERPNext Shopware
 
 Shopware Integration for ERPNext
 
 ### Installation
+
+This app needs Frappe and ERPNext version 16.50 or later.
 
 You can install this app using the [bench](https://github.com/frappe/bench) CLI:
 

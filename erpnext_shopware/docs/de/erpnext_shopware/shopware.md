@@ -11,6 +11,30 @@ gepflegt, eine Änderung dort würde bei der nächsten Übertragung überschrieb
 Einrichtung und erste Inbetriebnahme stehen in [Einrichtung](shopware-einrichtung.md), der
 Vergleich vor dem ersten Übertragen in [Vergleich mit dem Shop](shopware-vergleich.md).
 
+## Shopware in der Navigation
+
+Im Dock von ERPNext steht neben Vertrieb und Lager der Eintrag **Shopware**. Er öffnet die
+Startseite und die Seitenleiste mit den Bestellungen, den daraus angelegten Aufträgen, den
+Shop-Artikeln und der Einrichtung.
+
+Die Startseite zählt, was Aufmerksamkeit braucht. Ein Klick auf eine Zahl öffnet die Liste dazu:
+
+| Zahl | Was gezählt wird |
+| --- | --- |
+| *Neue Bestellungen* | Bestellungen mit dem Status „Neu“ |
+| *Importfehler bei Bestellungen* | Bestellungen mit einem Eintrag in *Übertragungsfehler*. Abgeschlossene, abgelehnte und im Shop stornierte zählen nicht. |
+| *Fehler bei der Statusübertragung* | Bestellungen, deren Status nicht an den Shop ging |
+| *Übertragungsfehler bei Artikeln* | Artikel mit einem Eintrag in *Fehler bei Übertragung an Shop* |
+| *Fehler bei der Bestandsübertragung* | Artikel mit einem Eintrag in *Fehler bei Bestandsübertragung an Shop* |
+
+Den Eintrag sieht, wer eine der Rollen Vertriebsbenutzer, Vertriebsleiter, Artikel-Manager oder
+System-Manager hat. In der Seitenleiste steht für jeden nur, was er öffnen darf.
+
+Ist das Dock angepasst, erscheint der Eintrag dort nicht von selbst: im Benutzermenü
+**Dock verwalten** öffnen, beim Eintrag *Shopware* auf das Auge klicken und speichern. Ist das
+Dock für alle angepasst, macht das ein Arbeitsbereich-Manager und wählt vorher in der Auswahl oben
+rechts im Dialog *Für alle*.
+
 ## So kommt eine Änderung in den Shop
 
 1. Artikel öffnen, im Reiter **Shopware** oder in den Stammdaten ändern, **speichern**.
@@ -46,7 +70,7 @@ Im Shop wird **kein Produkt gelöscht**. Ein Produkt, das nicht mehr verkauft we
 | Wiederauffüllzeit | *Wiederauffüllzeit in Tagen* |
 | Abverkauf | *Abverkauf* |
 | Maximale Bestellmenge | *Max. Verkaufsmenge*. 0 heißt: keine Grenze. |
-| Kategorien | *Shop Kategorien* |
+| Kategorien | *Shop-Kategorien* |
 | Eigenschaften (die Filter im Shop) | *Shop-Eigenschaften*, siehe [Eigenschaften](#eigenschaften) |
 | Cross-Selling (manuelle Produktlisten) | *Shop-Cross-Selling*, siehe [Cross-Selling](#cross-selling) |
 | Bilder, Titelbild, Alt-Text und Titel der Bilder | *Shop-Bilder*, siehe [Bilder](#bilder) |
@@ -85,7 +109,7 @@ anderen *Unterstützten Sprachen* der **Shopware-Einstellungen** sind **Shopware
 der Sprachen, in denen es eine Übersetzung gibt, etwa „en fr“. Ein Klick öffnet den Text in der
 Standardsprache und darunter ein Eingabefeld je Sprache. Übersetzung eintragen und speichern;
 ein geleertes Feld löscht die Übersetzung. Der Artikel selbst muss dafür nicht gespeichert
-werden. Die **Shop Kategorie** hat dieselbe Weltkugel an *Kategoriename*, *Beschreibung*,
+werden. Die **Shop-Kategorie** hat dieselbe Weltkugel an *Kategoriename*, *Beschreibung*,
 *Meta-Titel*, *Meta-Beschreibung* und *Schlüsselwörter*, die **Shopware-Cross-Selling-Gruppe** an
 *Gruppenname*. Für *Alt-Text* und
 *Titel* der Bilder steht die Weltkugel an der Tabelle *Shop-Bilder*, siehe [Bilder](#bilder).
@@ -114,7 +138,7 @@ die Suchleiste erreichbar und über *Übersetzungsübersicht* in den **Shopware-
 anlegen, eine Zeile je Datensatz, Feld und Sprache. Für einen Artikel steht in
 *Referenz DocType* „Item“, in *Referenzname* die Artikelnummer und in *Feldname* eines von
 `item_name`, `description`, `custom_shop_meta_title`, `custom_shop_meta_description`,
-`custom_shop_keywords`. Für eine Shop Kategorie sind es `category_name`, `description`,
+`custom_shop_keywords`. Für eine Shop-Kategorie sind es `category_name`, `description`,
 `meta_title`, `meta_description` und `keywords`, für eine Shopware-Cross-Selling-Gruppe `group_name`. Für ein Bild steht in
 *Referenz DocType* „Item Shop Image“, in *Referenzname* die ID seiner Zeile und in *Feldname*
 `alt` oder `title`. Vorhandene
@@ -123,12 +147,12 @@ Datensätze aktualisieren“ importieren.
 
 ## Shop-Kategorien
 
-Die Kategorien des Shops stehen in ERPNext als Baum der **Shop Kategorie**.
+Die Kategorien des Shops stehen in ERPNext als Baum der **Shop-Kategorie**.
 
-**Artikel zuordnen:** am Artikel im Reiter **Shopware** in *Shop Kategorien*, oder von der
+**Artikel zuordnen:** am Artikel im Reiter **Shopware** in *Shop-Kategorien*, oder von der
 Kategorie aus:
 
-- Die gespeicherte **Shop Kategorie** zeigt unten im Abschnitt *Artikel* die Artikel, die ihr
+- Die gespeicherte **Shop-Kategorie** zeigt unten im Abschnitt *Artikel* die Artikel, die ihr
   direkt zugeordnet sind, ohne die der Unterkategorien. **Artikel hinzufügen** öffnet eine
   Auswahl der Shop-Artikel, die noch nicht in der Kategorie sind; **Entfernen** nimmt die
   angehakten Zeilen heraus.
@@ -181,17 +205,17 @@ der nächsten Übertragung ändert sich die Adresse dieser Kategorie und ihrer U
 alte Adresse leitet auf die neue weiter. Nach dem Verschieben überträgt ERPNext die Artikel der
 Kategorie und ihrer Unterkategorien noch einmal, damit der Shop ihren Kategoriepfad neu berechnet.
 
-**Eine Kategorie übernehmen, die der Shop schon hat:** an der **Shop Kategorie** ihre ID aus dem
+**Eine Kategorie übernehmen, die der Shop schon hat:** an der **Shop-Kategorie** ihre ID aus dem
 Shop in *Shopware-Kategorie-ID* eintragen. Die ID hat 32 Zeichen aus 0-9 und a-f und darf an
 keiner anderen Kategorie stehen. Ist der *Kategoriebaum* angehakt, liest ERPNext beim Speichern die Kategorie aus dem Shop und
-übernimmt ihre Texte in jeder Sprache dorthin, wo die Shop Kategorie noch keinen hat. Kennt der
+übernimmt ihre Texte in jeder Sprache dorthin, wo die Shop-Kategorie noch keinen hat. Kennt der
 Shop die ID nicht oder ist er nicht erreichbar, wird nicht gespeichert. Ist die ID gespeichert,
 lässt sie sich nicht mehr ändern. Name, übergeordnete Kategorie und die übrigen Angaben kommen ab
 der nächsten Übertragung aus ERPNext.
 
 Zwei Kategorien mit derselben übergeordneten Kategorie dürfen nicht gleich heißen.
 
-**Löschen:** Wird eine **Shop Kategorie** mit *Shopware-Kategorie-ID* gelöscht, während der
+**Löschen:** Wird eine **Shop-Kategorie** mit *Shopware-Kategorie-ID* gelöscht, während der
 *Kategoriebaum* angehakt ist, schaltet ERPNext sie im Shop sofort aus, auch wenn *Produkte
 automatisch übertragen* nicht angehakt ist. Gelöscht wird sie dort nicht. Erreicht ERPNext den
 Shop nicht, bleibt die Kategorie in ERPNext, und die Meldung nennt den Grund. **Trotzdem löschen**

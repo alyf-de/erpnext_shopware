@@ -1,0 +1,23 @@
+{
+ "creation": "2026-12-22 13:27:53.767943",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Shopware Order",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Shopware Order\", \"sync_error\", \"is\", \"set\"], [\"Shopware Order\", \"status\", \"not in\", [\"Completed\", \"Rejected\", \"Cancelled in Shop\"]]]",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Shop Order Import Errors",
+ "modified": "2026-12-22 13:40:46.151233",
+ "modified_by": "Administrator",
+ "module": "Shopware",
+ "name": "Shop Order Import Errors",
+ "owner": "Administrator",
+ "report_function": "Sum",
+ "show_full_number": 0,
+ "show_percentage_stats": 0,
+ "stats_time_interval": "Daily",
+ "type": "Document Type"
+}

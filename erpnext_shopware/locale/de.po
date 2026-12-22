@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ERPNext Shopware VERSION\n"
 "Report-Msgid-Bugs-To: hallo@alyf.de\n"
-"POT-Creation-Date: 2026-12-19 20:43+0053\n"
+"POT-Creation-Date: 2026-12-22 13:53+0053\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: hallo@alyf.de\n"
 "Language: de\n"
@@ -82,6 +82,11 @@ msgstr "Adresszusatz 2"
 #: erpnext_shopware/shopware/sales_order.py:353
 msgid "Additional Lines"
 msgstr "Adresszusatz"
+
+#. Label of a Sidebar Item
+#: erpnext_shopware/shopware/sidebar/shopware/shopware.json:59
+msgid "All Shop Orders"
+msgstr "Alle Bestellungen"
 
 #: erpnext_shopware/shopware/link.py:751
 msgid "Already converted"
@@ -236,6 +241,11 @@ msgstr "Cross-Selling"
 msgid "Cross-Selling Group"
 msgstr "Cross-Selling-Gruppe"
 
+#. Label of a Sidebar Item
+#: erpnext_shopware/shopware/sidebar/shopware/shopware.json:198
+msgid "Cross-Selling Groups"
+msgstr "Cross-Selling-Gruppen"
+
 #: erpnext_shopware/shopware/link.py:504
 msgid "Cross-selling list not imported"
 msgstr "Cross-Selling-Liste nicht übernommen"
@@ -282,6 +292,11 @@ msgstr "Lieferstatus"
 #: erpnext_shopware/shopware/doctype/shopware_delivery_time/shopware_delivery_time.json:21
 msgid "Delivery Time"
 msgstr "Lieferzeit"
+
+#. Label of a Sidebar Item
+#: erpnext_shopware/shopware/sidebar/shopware/shopware.json:215
+msgid "Delivery Times"
+msgstr "Lieferzeiten"
 
 #: erpnext_shopware/shopware/link.py:206
 msgid "Delivery time created"
@@ -605,6 +620,13 @@ msgstr "Name leer, zu lang oder mit < oder >: {0}"
 #: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:229
 msgid "Names, texts, parent, order, active and visibility of the Shop Categories. A Shop Category created in ERPNext is created in the shop by the next transfer. A category only the shop has keeps everything but its place among its siblings. Before the next transfer, run Link Existing Products and then Compare Products with Shop. Renaming or moving a category changes its address in the shop; the old address redirects."
 msgstr "Namen, Texte, übergeordnete Kategorie, Reihenfolge, Aktiv und Sichtbarkeit der Shop-Kategorien. Eine in ERPNext angelegte Shop-Kategorie legt die nächste Übertragung im Shop an. Eine Kategorie, die nur der Shop hat, behält alles außer ihrem Platz unter ihren Geschwistern. Vor der nächsten Übertragung „Vorhandene Produkte verknüpfen“ und dann „Produkte mit Shop vergleichen“ ausführen. Umbenennen oder Verschieben einer Kategorie ändert ihre Adresse im Shop; die alte Adresse leitet weiter."
+
+#. Label of a Sidebar Item
+#. Label of a number card in the Shopware Workspace
+#: erpnext_shopware/shopware/sidebar/shopware/shopware.json:40
+#: erpnext_shopware/shopware/workspace/shopware/shopware.json:22
+msgid "New Shop Orders"
+msgstr "Neue Bestellungen"
 
 #: erpnext_shopware/shopware/category.py:108
 msgid "New categories"
@@ -935,9 +957,11 @@ msgstr "Technischer Name der Versandart"
 msgid "Shipping Tax"
 msgstr "Steuer auf Versand"
 
+#. Label of a Sidebar Item
 #: erpnext_shopware/shopware/custom_fields.py:112
+#: erpnext_shopware/shopware/sidebar/shopware/shopware.json:148
 msgid "Shop Categories"
-msgstr "Shop Kategorien"
+msgstr "Shop-Kategorien"
 
 #. Name of a DocType
 #: erpnext_shopware/public/js/item_list.js:9
@@ -1002,6 +1026,16 @@ msgstr "Shop-Bilder, Zeile {0}: {1} ist weder eine Datei dieses Systems noch ein
 msgid "Shop Images: repeated images were removed."
 msgstr "Shop-Bilder: Doppelte Bilder wurden entfernt."
 
+#. Label of a number card in the Shopware Workspace
+#: erpnext_shopware/shopware/workspace/shopware/shopware.json:34
+msgid "Shop Item Transfer Errors"
+msgstr "Übertragungsfehler bei Artikeln"
+
+#. Label of a Sidebar Item
+#: erpnext_shopware/shopware/sidebar/shopware/shopware.json:111
+msgid "Shop Items"
+msgstr "Shop-Artikel"
+
 #. Label of the locale (Data) field in DocType 'Shopware Language'
 #: erpnext_shopware/shopware/doctype/shopware_language/shopware_language.json:28
 msgid "Shop Locale"
@@ -1016,6 +1050,16 @@ msgstr "Shop-Protokoll"
 #: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:97
 msgid "Shop Order"
 msgstr "Bestellung"
+
+#. Label of a number card in the Shopware Workspace
+#: erpnext_shopware/shopware/workspace/shopware/shopware.json:26
+msgid "Shop Order Import Errors"
+msgstr "Importfehler bei Bestellungen"
+
+#. Label of a number card in the Shopware Workspace
+#: erpnext_shopware/shopware/workspace/shopware/shopware.json:30
+msgid "Shop Order Status Errors"
+msgstr "Fehler bei der Statusübertragung"
 
 #: erpnext_shopware/shopware/custom_fields.py:56
 msgid "Shop Product Number"
@@ -1035,6 +1079,11 @@ msgstr "Shop-Eigenschaften, Zeile {0}: {1} ist kein Wert des Artikelattributs {2
 msgid "Shop Properties, row {0}: {1} {2} is there twice."
 msgstr "Shop-Eigenschaften, Zeile {0}: {1} {2} steht doppelt in der Tabelle."
 
+#. Label of a Sidebar Item
+#: erpnext_shopware/shopware/sidebar/shopware/shopware.json:78
+msgid "Shop Sales Orders"
+msgstr "Aufträge aus dem Shop"
+
 #: erpnext_shopware/shopware/custom_fields.py:28
 msgid "Shop Status"
 msgstr "Shop-Status"
@@ -1042,6 +1091,11 @@ msgstr "Shop-Status"
 #: erpnext_shopware/shopware/custom_fields.py:88
 msgid "Shop Stock Transfer Error"
 msgstr "Fehler bei Bestandsübertragung an Shop"
+
+#. Label of a number card in the Shopware Workspace
+#: erpnext_shopware/shopware/workspace/shopware/shopware.json:38
+msgid "Shop Stock Transfer Errors"
+msgstr "Fehler bei der Bestandsübertragung"
 
 #. Label of the sync_error (Small Text) field in DocType 'Shop Category'
 #: erpnext_shopware/shopware/custom_fields.py:72
@@ -1100,7 +1154,11 @@ msgstr "Shop-Eigenschaften importiert"
 msgid "Shop properties incomplete"
 msgstr "Shop-Eigenschaften unvollständig"
 
+#. Title of a Sidebar
+#. Name of a Workspace
 #: erpnext_shopware/shopware/custom_fields.py:20
+#: erpnext_shopware/shopware/sidebar/shopware/shopware.json:248
+#: erpnext_shopware/shopware/workspace/shopware/shopware.json:13
 msgid "Shopware"
 msgstr "Shopware"
 
@@ -1164,7 +1222,9 @@ msgid "Shopware Product ID"
 msgstr "Shopware-Produkt-ID"
 
 #. Name of a DocType
+#. Label of a Sidebar Item
 #: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:389
+#: erpnext_shopware/shopware/sidebar/shopware/shopware.json:232
 msgid "Shopware Settings"
 msgstr "Shopware-Einstellungen"
 
@@ -1349,7 +1409,7 @@ msgstr "Der Auftrag weicht von der Shopware-Bestellung {0} ab:"
 #. Description of the 'Categories' (Check) field in DocType 'Shopware Settings'
 #: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:221
 msgid "The Shop Categories of an Item. Before the next transfer, run Compare Products with Shop: the transfer removes the product from every category the Item does not have."
-msgstr "Die Shop Kategorien eines Artikels. Vor der nächsten Übertragung „Produkte mit Shop vergleichen“ ausführen: Die Übertragung nimmt das Produkt aus jeder Kategorie, die der Artikel nicht hat."
+msgstr "Die Shop-Kategorien eines Artikels. Vor der nächsten Übertragung „Produkte mit Shop vergleichen“ ausführen: Die Übertragung nimmt das Produkt aus jeder Kategorie, die der Artikel nicht hat."
 
 #. Description of the 'Cross-Selling' (Check) field in DocType 'Shopware
 #. Settings'
@@ -1546,6 +1606,11 @@ msgstr "Die Variante hat keine Attribute."
 #: erpnext_shopware/shopware/doctype/shop_category/shop_category.json:99
 msgid "To take over a category the shop already has, enter its ID. With Category Tree ticked, saving reads its texts from the shop. Fixed once set."
 msgstr "Um eine Kategorie zu übernehmen, die der Shop schon hat, ihre ID eintragen. Ist „Kategoriebaum“ angehakt, liest das Speichern ihre Texte aus dem Shop. Einmal gesetzt, bleibt sie fest."
+
+#. Label of a Sidebar Item
+#: erpnext_shopware/shopware/sidebar/shopware/shopware.json:130
+msgid "Transfer Errors"
+msgstr "Übertragungsfehler"
 
 #. Label of the push_order_status (Check) field in DocType 'Shopware Settings'
 #: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:314

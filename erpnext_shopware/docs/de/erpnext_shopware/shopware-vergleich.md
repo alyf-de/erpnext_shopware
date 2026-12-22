@@ -84,7 +84,7 @@ In der Spalte *Feld* stehen außerdem zwei Hinweise, die keine Abweichung sind:
 
 ## Kategorien
 
-Mit angehaktem *Kategoriebaum* vergleicht ERPNext auch die **Shop Kategorien** mit den Kategorien
+Mit angehaktem *Kategoriebaum* vergleicht ERPNext auch die **Shop-Kategorien** mit den Kategorien
 des Shops und schreibt die Abweichungen in die zweite Datei. Es sind genau die Angaben, die die
 nächste Übertragung senden würde. Die Meldung am Ende nennt die Zahl der neuen Kategorien, der
 Kategorien mit Abweichungen und der Abweichungen, die eine Adresse ändern.
@@ -127,7 +127,7 @@ Kategorien mit Abweichungen und der Abweichungen, die eine Adresse ändern.
   ihn in ERPNext eintragen.
 - **`active`**: Ein Artikel, der in ERPNext aktiv und im Shop inaktiv ist, wird mit der
   Übertragung im Shop sichtbar.
-- **`categories`**: Ein Shop-Artikel ohne *Shop Kategorien* verliert im Shop alle Kategorien.
+- **`categories`**: Ein Shop-Artikel ohne *Shop-Kategorien* verliert im Shop alle Kategorien.
 - **`properties`**: Ein Artikel ohne *Shop-Eigenschaften* verliert im Shop alle Eigenschaften.
   Vorher **Vorhandene Produkte verknüpfen** ausführen, das übernimmt sie aus dem Shop.
 - **`crossSellings`**: Ein Artikel ohne *Shop-Cross-Selling* verliert im Shop seine manuellen

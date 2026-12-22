@@ -1,0 +1,23 @@
+{
+ "creation": "2026-12-22 13:27:53.662287",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Shopware Order",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Shopware Order\", \"status\", \"=\", \"New\"]]",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "New Shop Orders",
+ "modified": "2026-12-22 13:53:21.568870",
+ "modified_by": "Administrator",
+ "module": "Shopware",
+ "name": "New Shop Orders",
+ "owner": "Administrator",
+ "report_function": "Sum",
+ "show_full_number": 0,
+ "show_percentage_stats": 0,
+ "stats_time_interval": "Daily",
+ "type": "Document Type"
+}

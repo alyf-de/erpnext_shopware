@@ -61,8 +61,8 @@ den Kategoriebaum legt der Abschnitt *ERPNext pflegt* fest, ob sie aus ERPNext k
 | --- | --- |
 | *Bilder* | die *Shop-Bilder* des Artikels mit Alt-Text und Titel |
 | *Cross-Selling* | die Listen aus dem *Shop-Cross-Selling*. Dynamische Listen des Shops bleiben immer. |
-| *Kategorien* | die Zuordnung zu den *Shop Kategorien* |
-| *Kategoriebaum* | die **Shop Kategorien** selbst: Namen, Texte, übergeordnete Kategorie, Reihenfolge, Aktiv und Sichtbarkeit in der Navigation, siehe [Shop-Kategorien](shopware.md#shop-kategorien). Unabhängig von *Kategorien*. |
+| *Kategorien* | die Zuordnung zu den *Shop-Kategorien* |
+| *Kategoriebaum* | die **Shop-Kategorien** selbst: Namen, Texte, übergeordnete Kategorie, Reihenfolge, Aktiv und Sichtbarkeit in der Navigation, siehe [Shop-Kategorien](shopware.md#shop-kategorien). Unabhängig von *Kategorien*. |
 | *Eigenschaften* | die *Shop-Eigenschaften*. Die Optionen einer Variante und die **Artikelattribute** mit ihren Werten werden immer übertragen. |
 | *Beschreibung und SEO-Texte* | Beschreibung, Meta-Titel und Meta-Beschreibung in allen Sprachen. Der Name wird immer übertragen. |
 
@@ -85,8 +85,8 @@ Shop. Deshalb in dieser Reihenfolge vorgehen:
 2. Den Teil anhaken und speichern.
 3. **Vorhandene Produkte verknüpfen**, damit ERPNext den Teil aus dem Shop übernimmt. Kategorien,
    Meta-Texte und die Beschreibung in der Standardsprache übernimmt der Lauf bei den Artikeln
-   nicht; sie müssen in ERPNext stehen. Beim *Kategoriebaum* übernimmt er die Texte der Shop
-   Kategorien, siehe [Produkte verknüpfen](#produkte-verknupfen).
+   nicht; sie müssen in ERPNext stehen. Beim *Kategoriebaum* übernimmt er die Texte der
+   Shop-Kategorien, siehe [Produkte verknüpfen](#produkte-verknupfen).
 4. **Produkte mit Shop vergleichen** und die Abweichungen klären. Beim *Kategoriebaum* stehen sie
    in einer zweiten Datei, siehe [Vergleich mit dem Shop](shopware-vergleich.md#kategorien).
 5. *Produkte automatisch übertragen* wieder anhaken.
@@ -127,12 +127,12 @@ Die Punkte zu Texten, Eigenschaften, Cross-Selling und Bildern gelten nur für T
 - **Cross-Selling** überträgt ERPNext und löscht am Produkt jede manuelle Liste, die nicht aus
   ERPNext kommt. Die Listen müssen deshalb vorher mit Schritt 4 übernommen sein. Zeilen
   „Shop-Cross-Selling unvollständig“ in der Ergebnisdatei vorher klären.
-- **Kategoriebaum:** Jede Shop Kategorie, die es im Shop schon gibt, braucht vorher ihre
+- **Kategoriebaum:** Jede Shop-Kategorie, die es im Shop schon gibt, braucht vorher ihre
   *Shopware-Kategorie-ID*, eingetragen von Hand oder über den Datenimport. Eine Kategorie ohne ID legt
   die erste Übertragung im Shop neu an, auch wenn es dort schon eine mit demselben Namen gibt.
   Die Kategorien, die der Vergleich als „Neue Kategorie“ nennt, vorher prüfen. Auch die oberste
-  Kategorie des Shops, unter der die Navigation hängt, braucht eine Shop Kategorie mit ihrer ID:
-  Eine Shop Kategorie ohne *Übergeordnete Kategorie* wird im Shop zu einer obersten Kategorie. Der
+  Kategorie des Shops, unter der die Navigation hängt, braucht eine Shop-Kategorie mit ihrer ID:
+  Eine Shop-Kategorie ohne *Übergeordnete Kategorie* wird im Shop zu einer obersten Kategorie. Der
   Vergleich zeigt das als Abweichungen in `parentId`.
 - **Bilder** überträgt ERPNext und löscht am Produkt jedes Bild, das nicht in den *Shop-Bildern*
   des Artikels steht. Die Bilder müssen deshalb vorher mit Schritt 4 übernommen sein; das Löschen
@@ -243,7 +243,7 @@ Danach übernimmt der Lauf die manuellen Cross-Selling-Listen der Produkte. Dyna
 | Shop-Bilder nicht importiert | Ein Bild ließ sich nicht herunterladen; die Anmerkung nennt den Fehler. Der Artikel bleibt ohne Bilder, der nächste Lauf versucht es erneut. **Vor dem Übertragen klären**, sonst löscht die Übertragung die Bilder im Shop. |
 | Artikel ohne Shop-Produkt | Shop-Artikel, zu dem es im Shop kein Produkt gibt. Er wird bei der Übertragung neu angelegt. |
 | Shop-Produkt ohne Artikel | Produkt im Shop, zu dem es keinen Shop-Artikel gibt. ERPNext fasst es nicht an. |
-| Shop-Kategorie nicht gefunden | Eine Shop Kategorie hat eine *Shopware-Kategorie-ID*, die der Shop nicht kennt. Die Anmerkung nennt die Kategorie. Die nächste Übertragung legt sie mit dieser ID neu an; ist die ID falsch, vorher korrigieren. |
+| Shop-Kategorie nicht gefunden | Eine Shop-Kategorie hat eine *Shopware-Kategorie-ID*, die der Shop nicht kennt. Die Anmerkung nennt die Kategorie. Die nächste Übertragung legt sie mit dieser ID neu an; ist die ID falsch, vorher korrigieren. |
 
 Zuletzt übernimmt der Lauf die Bilder der Produkte:
 
@@ -260,7 +260,7 @@ Zuletzt übernimmt der Lauf die Bilder der Produkte:
   Name in der Standardsprache.
 
 Mit angehaktem *Kategoriebaum* übernimmt der Lauf zuletzt die Texte der Kategorien. Er legt keine
-Shop Kategorie an und verknüpft keine; er nimmt jede, die eine *Shopware-Kategorie-ID* hat:
+Shop-Kategorie an und verknüpft keine; er nimmt jede, die eine *Shopware-Kategorie-ID* hat:
 
 - Name, Beschreibung, Meta-Titel, Meta-Beschreibung und Schlüsselwörter aus dem Shop kommen
   **nur dorthin, wo ERPNext noch keinen Text hat**: die Standardsprache in das Feld der Kategorie,
