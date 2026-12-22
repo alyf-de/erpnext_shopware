@@ -175,7 +175,7 @@ class CategoryTestCase(ProductTestCase):
 
 class TestCategoryTransfer(CategoryTestCase):
 	def test_nothing_differs_nothing_is_written(self):
-		root = _category("_Test Wurzel", shopware_id="a1" * 16)
+		root = _category("_Test Wurzel", shopware_id="a1" * 16, is_group=1)
 		child = _category("_Test Kind", root, shopware_id="a2" * 16, description="<p>Text</p>")
 		child.db_set("sync_error", "an old error")
 		_make_translation(child, "category_name", "en", "Child")
@@ -199,7 +199,7 @@ class TestCategoryTransfer(CategoryTestCase):
 		self.assertIsNone(frappe.db.get_value("Shop Category", child.name, "sync_error"))
 
 	def test_new_categories_are_created_as_pages_parents_first(self):
-		root = _category("_Test Wurzel")
+		root = _category("_Test Wurzel", is_group=1)
 		child = _category("_Test Kind", root, keywords="eins, zwei")
 		_category("_Test Übernommen", shopware_id="a3" * 16)
 		shop = self._push(CategoryShop())
@@ -249,7 +249,7 @@ class TestCategoryTransfer(CategoryTestCase):
 		self.assertEqual(shop.category_upserts(), [{"id": _id(first), "active": False}])
 
 	def test_order_follows_erpnext_then_the_shops_own(self):
-		parent = _category("_Test Eltern", shopware_id="b0" * 16)
+		parent = _category("_Test Eltern", shopware_id="b0" * 16, is_group=1)
 		known = _category("_Test Bekannt", parent, shopware_id="b1" * 16, position=2)
 		new = _category("_Test Neu", parent, position=1)
 		shop = CategoryShop(
@@ -276,7 +276,7 @@ class TestCategoryTransfer(CategoryTestCase):
 		self.assertEqual(shop.category_upserts(), [])
 
 	def test_a_category_only_the_shop_has_is_not_changed(self):
-		parent = _category("_Test Eltern", shopware_id="b0" * 16)
+		parent = _category("_Test Eltern", shopware_id="b0" * 16, is_group=1)
 		_category("_Test Bekannt", parent, shopware_id="b1" * 16)
 		shop = CategoryShop(
 			[
@@ -558,7 +558,7 @@ class TestCategoryDelete(CategoryTestCase):
 
 class TestCategoryValidation(CategoryTestCase):
 	def test_siblings_need_different_names(self):
-		root = _category("_Test Wurzel")
+		root = _category("_Test Wurzel", is_group=1)
 		_category("_Test Kind", root)
 		self.assertRaises(frappe.ValidationError, _category, " _test kind ", root)
 		# the same name under another parent is fine
