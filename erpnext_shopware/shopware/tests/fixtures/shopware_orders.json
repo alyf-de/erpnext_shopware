@@ -1,0 +1,2091 @@
+{
+ "10021": {
+  "id": "01a231717611789b97e56252f179debe",
+  "orderNumber": "10021",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:50:49.101+00:00",
+  "amountTotal": 28.15,
+  "amountNet": 23.66,
+  "positionPrice": 20,
+  "taxStatus": "gross",
+  "shippingTotal": 8.15,
+  "customerComment": "Testbestellung 1",
+  "primaryOrderDeliveryId": "01a2317176107ec4b5bc9e364043b492",
+  "primaryOrderTransactionId": "01a231717611780897e56252f0c4fce5",
+  "price": {
+   "netPrice": 23.66,
+   "totalPrice": 28.15,
+   "positionPrice": 20,
+   "calculatedTaxes": [
+    {
+     "tax": 4.49,
+     "taxRate": 19,
+     "price": 28.15
+    }
+   ]
+  },
+  "stateMachineState": {
+   "technicalName": "open"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "75323e7569aa45678618c513c4cacee2",
+   "customerNumber": "TEST-P01",
+   "email": "c1.privat@example.com",
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "company": null,
+   "vatIds": null,
+   "salutation": {
+    "salutationKey": "not_specified",
+    "displayName": "Keine Angabe"
+   },
+   "customer": {
+    "guest": false,
+    "customerNumber": "TEST-P01"
+   }
+  },
+  "billingAddress": {
+   "id": "01a2317176107143b5bc9e363f936341",
+   "company": null,
+   "department": null,
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "street": "Teststraße 1",
+   "additionalAddressLine1": null,
+   "additionalAddressLine2": null,
+   "zipcode": "30159",
+   "city": "Hannover",
+   "phoneNumber": "+49 511 0000001",
+   "country": {
+    "iso": "DE",
+    "name": "Deutschland"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a2317176107ec4b5bc9e364043b492",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping",
+     "name": "Standardversand"
+    },
+    "shippingCosts": {
+     "unitPrice": 8.15,
+     "totalPrice": 8.15,
+     "calculatedTaxes": [
+      {
+       "tax": 1.3,
+       "taxRate": 19,
+       "price": 8.15
+      }
+     ]
+    },
+    "shippingOrderAddress": {
+     "id": "01a2317176107143b5bc9e363f936341",
+     "company": null,
+     "department": null,
+     "firstName": "Testa",
+     "lastName": "Privatkunde",
+     "street": "Teststraße 1",
+     "additionalAddressLine1": null,
+     "additionalAddressLine2": null,
+     "zipcode": "30159",
+     "city": "Hannover",
+     "phoneNumber": "+49 511 0000001",
+     "country": {
+      "iso": "DE",
+      "name": "Deutschland"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a23171760f761896d47af9f26bb405",
+    "type": "product",
+    "productId": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "label": "Testprodukt A",
+    "quantity": 2,
+    "unitPrice": 10,
+    "totalPrice": 20,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2002"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 3.19,
+       "taxRate": 19,
+       "price": 20
+      }
+     ]
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a231717611780897e56252f0c4fce5",
+    "createdAt": "2026-12-01T11:50:49.193+00:00",
+    "paymentMethod": {
+     "technicalName": "payment_invoicepayment",
+     "name": "Rechnung"
+    },
+    "stateMachineState": {
+     "technicalName": "open",
+     "name": "Offen"
+    },
+    "customFields": null,
+    "amount": {
+     "totalPrice": 28.15
+    }
+   }
+  ]
+ },
+ "10023": {
+  "id": "01a231722aa575ba83e33e66987c54ac",
+  "orderNumber": "10023",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:51:35.332+00:00",
+  "amountTotal": 33.8,
+  "amountNet": 33.8,
+  "positionPrice": 16.8,
+  "taxStatus": "tax-free",
+  "shippingTotal": 17,
+  "customerComment": null,
+  "primaryOrderDeliveryId": "01a231722aa5738583e33e669852c70e",
+  "primaryOrderTransactionId": "01a231722aa5750683e33e6698557e6b",
+  "price": {
+   "netPrice": 33.8,
+   "totalPrice": 33.8,
+   "positionPrice": 16.8,
+   "calculatedTaxes": []
+  },
+  "stateMachineState": {
+   "technicalName": "open"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "01a2317223897d8998a642126f3520d6",
+   "customerNumber": "TEST-B01",
+   "email": "c3.firma@example.com",
+   "firstName": "Anna",
+   "lastName": "Wiener",
+   "company": "Muster Handel GmbH",
+   "vatIds": [
+    "ATU12345678"
+   ],
+   "salutation": {
+    "salutationKey": "not_specified",
+    "displayName": "Keine Angabe"
+   },
+   "customer": {
+    "guest": false,
+    "customerNumber": "TEST-B01"
+   }
+  },
+  "billingAddress": {
+   "id": "01a231722aa5717883e33e6697a91293",
+   "company": "Muster Handel GmbH",
+   "department": null,
+   "firstName": "Anna",
+   "lastName": "Wiener",
+   "street": "Ringstraße 10",
+   "additionalAddressLine1": null,
+   "additionalAddressLine2": null,
+   "zipcode": "1010",
+   "city": "Wien",
+   "phoneNumber": "+43 1 0000003",
+   "country": {
+    "iso": "AT",
+    "name": "Österreich"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a231722aa5738583e33e669852c70e",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping_eu",
+     "name": "Versand EU"
+    },
+    "shippingCosts": {
+     "unitPrice": 17,
+     "totalPrice": 17,
+     "calculatedTaxes": []
+    },
+    "shippingOrderAddress": {
+     "id": "01a231722aa5717883e33e6697a91293",
+     "company": "Muster Handel GmbH",
+     "department": null,
+     "firstName": "Anna",
+     "lastName": "Wiener",
+     "street": "Ringstraße 10",
+     "additionalAddressLine1": null,
+     "additionalAddressLine2": null,
+     "zipcode": "1010",
+     "city": "Wien",
+     "phoneNumber": "+43 1 0000003",
+     "country": {
+      "iso": "AT",
+      "name": "Österreich"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a231722aa47ee9a81acfc95551ca7d",
+    "type": "product",
+    "productId": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "label": "Testprodukt A",
+    "quantity": 2,
+    "unitPrice": 8.4,
+    "totalPrice": 16.8,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2002"
+    },
+    "price": {
+     "calculatedTaxes": []
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a231722aa5750683e33e6698557e6b",
+    "createdAt": "2026-12-01T11:51:35.377+00:00",
+    "paymentMethod": {
+     "technicalName": "payment_prepayment",
+     "name": "Vorauszahlung per Banküberweisung"
+    },
+    "stateMachineState": {
+     "technicalName": "open",
+     "name": "Offen"
+    },
+    "customFields": null,
+    "amount": {
+     "totalPrice": 33.8
+    }
+   }
+  ]
+ },
+ "10025": {
+  "id": "01a23172703c7ceda65ebb49a1606995",
+  "orderNumber": "10025",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:51:53.148+00:00",
+  "amountTotal": 65.31,
+  "amountNet": 54.88,
+  "positionPrice": 45.13,
+  "taxStatus": "net",
+  "shippingTotal": 9.75,
+  "customerComment": null,
+  "primaryOrderDeliveryId": "01a23172703c7b89a65ebb49a0265a23",
+  "primaryOrderTransactionId": "01a23172703c7c3da65ebb49a0fe6fd7",
+  "price": {
+   "netPrice": 54.88,
+   "totalPrice": 65.31,
+   "positionPrice": 45.13,
+   "calculatedTaxes": [
+    {
+     "tax": 10.43,
+     "taxRate": 19,
+     "price": 54.88
+    }
+   ]
+  },
+  "stateMachineState": {
+   "technicalName": "open"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "01a23172696e706ab299854ad85d84e1",
+   "customerNumber": "TEST-B02",
+   "email": "c4.haendler15@example.com",
+   "firstName": "Petra",
+   "lastName": "Rabatt",
+   "company": "Rabatt Handel GmbH",
+   "vatIds": [
+    "DE822222222"
+   ],
+   "salutation": {
+    "salutationKey": "not_specified",
+    "displayName": "Keine Angabe"
+   },
+   "customer": {
+    "guest": false,
+    "customerNumber": "TEST-B02"
+   }
+  },
+  "billingAddress": {
+   "id": "01a23172703c7a35a65ebb499f6130c7",
+   "company": "Rabatt Handel GmbH",
+   "department": null,
+   "firstName": "Petra",
+   "lastName": "Rabatt",
+   "street": "Handelsweg 7",
+   "additionalAddressLine1": null,
+   "additionalAddressLine2": null,
+   "zipcode": "20095",
+   "city": "Hamburg",
+   "phoneNumber": "+49 40 0000005",
+   "country": {
+    "iso": "DE",
+    "name": "Deutschland"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a23172703c7b89a65ebb49a0265a23",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping",
+     "name": "Standardversand"
+    },
+    "shippingCosts": {
+     "unitPrice": 9.75,
+     "totalPrice": 9.75,
+     "calculatedTaxes": [
+      {
+       "tax": 1.85,
+       "taxRate": 19,
+       "price": 9.75
+      }
+     ]
+    },
+    "shippingOrderAddress": {
+     "id": "01a23172703c7a35a65ebb499f6130c7",
+     "company": "Rabatt Handel GmbH",
+     "department": null,
+     "firstName": "Petra",
+     "lastName": "Rabatt",
+     "street": "Handelsweg 7",
+     "additionalAddressLine1": null,
+     "additionalAddressLine2": null,
+     "zipcode": "20095",
+     "city": "Hamburg",
+     "phoneNumber": "+49 40 0000005",
+     "country": {
+      "iso": "DE",
+      "name": "Deutschland"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a23172703c76b0a65ebb499dcbb2e7",
+    "type": "product",
+    "productId": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "label": "Testprodukt A",
+    "quantity": 4,
+    "unitPrice": 8.4,
+    "totalPrice": 33.6,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2002"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 6.38,
+       "taxRate": 19,
+       "price": 33.6
+      }
+     ]
+    }
+   },
+   {
+    "id": "01a23172703c7851a65ebb499df45a14",
+    "type": "product",
+    "productId": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
+    "label": "Testprodukt C",
+    "quantity": 2,
+    "unitPrice": 9.75,
+    "totalPrice": 19.5,
+    "position": 2,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2003"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 3.71,
+       "taxRate": 19,
+       "price": 19.5
+      }
+     ]
+    }
+   },
+   {
+    "id": "01a23172703c78f9a65ebb499e8275dd",
+    "type": "promotion",
+    "productId": null,
+    "label": "15% Testrabatt",
+    "quantity": 1,
+    "unitPrice": -7.97,
+    "totalPrice": -7.97,
+    "position": 3,
+    "parentId": null,
+    "payload": {},
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": -1.51,
+       "taxRate": 19,
+       "price": -7.97
+      }
+     ]
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a23172703c7c3da65ebb49a0fe6fd7",
+    "createdAt": "2026-12-01T11:51:53.191+00:00",
+    "paymentMethod": {
+     "technicalName": "payment_invoicepayment",
+     "name": "Rechnung"
+    },
+    "stateMachineState": {
+     "technicalName": "open",
+     "name": "Offen"
+    },
+    "customFields": null,
+    "amount": {
+     "totalPrice": 65.31
+    }
+   }
+  ]
+ },
+ "10026": {
+  "id": "01a2317286d2792f934eb3b1ab421434",
+  "orderNumber": "10026",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:51:58.930+00:00",
+  "amountTotal": 29.75,
+  "amountNet": 25,
+  "positionPrice": 21.6,
+  "taxStatus": "gross",
+  "shippingTotal": 8.15,
+  "customerComment": null,
+  "primaryOrderDeliveryId": "01a2317286d2777c934eb3b1aaa79653",
+  "primaryOrderTransactionId": "01a2317286d278c0934eb3b1ab007364",
+  "price": {
+   "netPrice": 25,
+   "totalPrice": 29.75,
+   "positionPrice": 21.6,
+   "calculatedTaxes": [
+    {
+     "tax": 4.75,
+     "taxRate": 19,
+     "price": 29.75
+    }
+   ]
+  },
+  "stateMachineState": {
+   "technicalName": "open"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "01a2317274cb75749c3b2531312b76d1",
+   "customerNumber": "TEST-B03",
+   "email": "c5.gast@example.com",
+   "firstName": "Gerd",
+   "lastName": "Gast",
+   "company": "Gast GmbH",
+   "vatIds": null,
+   "salutation": {
+    "salutationKey": "mr",
+    "displayName": "Herr"
+   },
+   "customer": {
+    "guest": true,
+    "customerNumber": "TEST-B03"
+   }
+  },
+  "billingAddress": {
+   "id": "01a2317286d275f7934eb3b1a9dfe78e",
+   "company": "Gast GmbH",
+   "department": null,
+   "firstName": "Gerd",
+   "lastName": "Gast",
+   "street": "Gästeweg 3",
+   "additionalAddressLine1": null,
+   "additionalAddressLine2": null,
+   "zipcode": "80331",
+   "city": "München",
+   "phoneNumber": "+49 89 0000006",
+   "country": {
+    "iso": "DE",
+    "name": "Deutschland"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a2317286d2777c934eb3b1aaa79653",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping",
+     "name": "Standardversand"
+    },
+    "shippingCosts": {
+     "unitPrice": 8.15,
+     "totalPrice": 8.15,
+     "calculatedTaxes": [
+      {
+       "tax": 1.3,
+       "taxRate": 19,
+       "price": 8.15
+      }
+     ]
+    },
+    "shippingOrderAddress": {
+     "id": "01a2317286d275f7934eb3b1a9dfe78e",
+     "company": "Gast GmbH",
+     "department": null,
+     "firstName": "Gerd",
+     "lastName": "Gast",
+     "street": "Gästeweg 3",
+     "additionalAddressLine1": null,
+     "additionalAddressLine2": null,
+     "zipcode": "80331",
+     "city": "München",
+     "phoneNumber": "+49 89 0000006",
+     "country": {
+      "iso": "DE",
+      "name": "Deutschland"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a2317286d273b6934eb3b1a8f33459",
+    "type": "product",
+    "productId": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
+    "label": "Testprodukt C",
+    "quantity": 1,
+    "unitPrice": 11.6,
+    "totalPrice": 11.6,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2003"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 1.85,
+       "taxRate": 19,
+       "price": 11.6
+      }
+     ]
+    }
+   },
+   {
+    "id": "01a2317286d274c8934eb3b1a91a8621",
+    "type": "product",
+    "productId": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "label": "Testprodukt A",
+    "quantity": 1,
+    "unitPrice": 10,
+    "totalPrice": 10,
+    "position": 2,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2002"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 1.6,
+       "taxRate": 19,
+       "price": 10
+      }
+     ]
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a2317286d278c0934eb3b1ab007364",
+    "createdAt": "2026-12-01T11:51:58.968+00:00",
+    "paymentMethod": {
+     "technicalName": "payment_prepayment",
+     "name": "Vorauszahlung per Banküberweisung"
+    },
+    "stateMachineState": {
+     "technicalName": "open",
+     "name": "Offen"
+    },
+    "customFields": null,
+    "amount": {
+     "totalPrice": 29.75
+    }
+   }
+  ]
+ },
+ "10027": {
+  "id": "01a23172911c774f9c0bf71fae9b7031",
+  "orderNumber": "10027",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:52:01.563+00:00",
+  "amountTotal": 40.7,
+  "amountNet": 34.2,
+  "positionPrice": 32.55,
+  "taxStatus": "gross",
+  "shippingTotal": 8.15,
+  "customerComment": "Bitte an den Wareneingang liefern",
+  "primaryOrderDeliveryId": "01a23172911c74f99c0bf71fad2536eb",
+  "primaryOrderTransactionId": "01a23172911c76d09c0bf71fae243c32",
+  "price": {
+   "netPrice": 34.2,
+   "totalPrice": 40.7,
+   "positionPrice": 32.55,
+   "calculatedTaxes": [
+    {
+     "tax": 6.5,
+     "taxRate": 19,
+     "price": 40.7
+    }
+   ]
+  },
+  "stateMachineState": {
+   "technicalName": "open"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "01a231728b6f761c9b2a2c08149831f0",
+   "customerNumber": "TEST-B04",
+   "email": "c6.adressen@example.com",
+   "firstName": "Berta",
+   "lastName": "Buchhaltung",
+   "company": "Beispiel AG",
+   "vatIds": [
+    "DE833333333"
+   ],
+   "salutation": {
+    "salutationKey": "not_specified",
+    "displayName": "Keine Angabe"
+   },
+   "customer": {
+    "guest": false,
+    "customerNumber": "TEST-B04"
+   }
+  },
+  "billingAddress": {
+   "id": "01a23172911c75609c0bf71fade8bcb8",
+   "company": "Beispiel AG",
+   "department": "Buchhaltung",
+   "firstName": "Berta",
+   "lastName": "Buchhaltung",
+   "street": "Rechnungsallee 1",
+   "additionalAddressLine1": "Haus B, 2. OG",
+   "additionalAddressLine2": "Postfach 1234",
+   "zipcode": "70173",
+   "city": "Stuttgart",
+   "phoneNumber": "+49 711 0000007",
+   "country": {
+    "iso": "DE",
+    "name": "Deutschland"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a23172911c74f99c0bf71fad2536eb",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping",
+     "name": "Standardversand"
+    },
+    "shippingCosts": {
+     "unitPrice": 8.15,
+     "totalPrice": 8.15,
+     "calculatedTaxes": [
+      {
+       "tax": 1.3,
+       "taxRate": 19,
+       "price": 8.15
+      }
+     ]
+    },
+    "shippingOrderAddress": {
+     "id": "01a23172911c72bc9c0bf71fad252b11",
+     "company": "Beispiel AG Lager",
+     "department": "Wareneingang",
+     "firstName": "Willi",
+     "lastName": "Wareneingang",
+     "street": "Lieferweg 99",
+     "additionalAddressLine1": "Tor 3",
+     "additionalAddressLine2": "Rampe hinten",
+     "zipcode": "04109",
+     "city": "Leipzig",
+     "phoneNumber": "+49 341 0000008",
+     "country": {
+      "iso": "DE",
+      "name": "Deutschland"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a23172911c70d49c0bf71fac6fcaa5",
+    "type": "product",
+    "productId": "a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3",
+    "label": "Testprodukt B",
+    "quantity": 1,
+    "unitPrice": 32.55,
+    "totalPrice": 32.55,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2001"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 5.2,
+       "taxRate": 19,
+       "price": 32.55
+      }
+     ]
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a23172911c76d09c0bf71fae243c32",
+    "createdAt": "2026-12-01T11:52:01.598+00:00",
+    "paymentMethod": {
+     "technicalName": "payment_invoicepayment",
+     "name": "Rechnung"
+    },
+    "stateMachineState": {
+     "technicalName": "open",
+     "name": "Offen"
+    },
+    "customFields": null,
+    "amount": {
+     "totalPrice": 40.7
+    }
+   }
+  ]
+ },
+ "10029": {
+  "id": "01a23172c191712289d602f778e39c8f",
+  "orderNumber": "10029",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:52:13.968+00:00",
+  "amountTotal": 18.15,
+  "amountNet": 15.25,
+  "positionPrice": 10,
+  "taxStatus": "gross",
+  "shippingTotal": 8.15,
+  "customerComment": null,
+  "primaryOrderDeliveryId": "01a23172c1907fdb86b7bb476f86d7ac",
+  "primaryOrderTransactionId": "01a23172c191708389d602f778255a0c",
+  "price": {
+   "netPrice": 15.25,
+   "totalPrice": 18.15,
+   "positionPrice": 10,
+   "calculatedTaxes": [
+    {
+     "tax": 2.9,
+     "taxRate": 19,
+     "price": 18.15
+    }
+   ]
+  },
+  "stateMachineState": {
+   "technicalName": "open"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "75323e7569aa45678618c513c4cacee2",
+   "customerNumber": "TEST-P01",
+   "email": "c1.privat@example.com",
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "company": null,
+   "vatIds": null,
+   "salutation": {
+    "salutationKey": "not_specified",
+    "displayName": "Keine Angabe"
+   },
+   "customer": {
+    "guest": false,
+    "customerNumber": "TEST-P01"
+   }
+  },
+  "billingAddress": {
+   "id": "01a23172c1907e9f86b7bb476f644052",
+   "company": null,
+   "department": null,
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "street": "Teststraße 1",
+   "additionalAddressLine1": null,
+   "additionalAddressLine2": null,
+   "zipcode": "30159",
+   "city": "Hannover",
+   "phoneNumber": "+49 511 0000001",
+   "country": {
+    "iso": "DE",
+    "name": "Deutschland"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a23172c1907fdb86b7bb476f86d7ac",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping",
+     "name": "Standardversand"
+    },
+    "shippingCosts": {
+     "unitPrice": 8.15,
+     "totalPrice": 8.15,
+     "calculatedTaxes": [
+      {
+       "tax": 1.3,
+       "taxRate": 19,
+       "price": 8.15
+      }
+     ]
+    },
+    "shippingOrderAddress": {
+     "id": "01a23172c1907e9f86b7bb476f644052",
+     "company": null,
+     "department": null,
+     "firstName": "Testa",
+     "lastName": "Privatkunde",
+     "street": "Teststraße 1",
+     "additionalAddressLine1": null,
+     "additionalAddressLine2": null,
+     "zipcode": "30159",
+     "city": "Hannover",
+     "phoneNumber": "+49 511 0000001",
+     "country": {
+      "iso": "DE",
+      "name": "Deutschland"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a23172c1907c8b86b7bb476f28d6d5",
+    "type": "product",
+    "productId": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "label": "Testprodukt A",
+    "quantity": 1,
+    "unitPrice": 10,
+    "totalPrice": 10,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2002"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 1.6,
+       "taxRate": 19,
+       "price": 10
+      }
+     ]
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a23172c191708389d602f778255a0c",
+    "createdAt": "2026-12-01T11:52:14.017+00:00",
+    "paymentMethod": {
+     "technicalName": "swag_paypal_paypal",
+     "name": "PayPal"
+    },
+    "stateMachineState": {
+     "technicalName": "unconfirmed",
+     "name": "Unbestätigt"
+    },
+    "customFields": {
+     "swag_paypal_order_id": "1TE00001ST000001P",
+     "swag_paypal_is_sandbox": true,
+     "swag_paypal_partner_attribution_id": "shopwareAG_Cart_Shopware6_PPCP"
+    },
+    "amount": {
+     "totalPrice": 18.15
+    }
+   }
+  ]
+ },
+ "10031_before_paid": {
+  "id": "01a23172fd8676669c02506ec0a85805",
+  "orderNumber": "10031",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:52:29.317+00:00",
+  "amountTotal": 19.75,
+  "amountNet": 16.6,
+  "positionPrice": 11.6,
+  "taxStatus": "gross",
+  "shippingTotal": 8.15,
+  "customerComment": null,
+  "primaryOrderDeliveryId": "01a23172fd86752b9c02506ebfbbbbcf",
+  "primaryOrderTransactionId": "01a23172fd8676109c02506ec04ef333",
+  "price": {
+   "netPrice": 16.6,
+   "totalPrice": 19.75,
+   "positionPrice": 11.6,
+   "calculatedTaxes": [
+    {
+     "tax": 3.15,
+     "taxRate": 19,
+     "price": 19.75
+    }
+   ]
+  },
+  "stateMachineState": {
+   "technicalName": "open"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "75323e7569aa45678618c513c4cacee2",
+   "customerNumber": "TEST-P01",
+   "email": "c1.privat@example.com",
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "company": null,
+   "vatIds": null,
+   "salutation": {
+    "salutationKey": "not_specified",
+    "displayName": "Keine Angabe"
+   },
+   "customer": null
+  },
+  "billingAddress": {
+   "id": "01a23172fd8673ba9c02506ebf61b5e8",
+   "company": null,
+   "department": null,
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "street": "Teststraße 1",
+   "additionalAddressLine1": null,
+   "additionalAddressLine2": null,
+   "zipcode": "30159",
+   "city": "Hannover",
+   "phoneNumber": "+49 511 0000001",
+   "country": {
+    "iso": "DE",
+    "name": "Deutschland"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a23172fd86752b9c02506ebfbbbbcf",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping",
+     "name": "Standardversand"
+    },
+    "shippingCosts": {
+     "unitPrice": 8.15,
+     "totalPrice": 8.15,
+     "calculatedTaxes": [
+      {
+       "tax": 1.3,
+       "taxRate": 19,
+       "price": 8.15
+      }
+     ]
+    },
+    "shippingOrderAddress": {
+     "id": "01a23172fd8673ba9c02506ebf61b5e8",
+     "company": null,
+     "department": null,
+     "firstName": "Testa",
+     "lastName": "Privatkunde",
+     "street": "Teststraße 1",
+     "additionalAddressLine1": null,
+     "additionalAddressLine2": null,
+     "zipcode": "30159",
+     "city": "Hannover",
+     "phoneNumber": "+49 511 0000001",
+     "country": {
+      "iso": "DE",
+      "name": "Deutschland"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a23172fd8671db9c02506ebf35b5e5",
+    "type": "product",
+    "productId": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
+    "label": "Testprodukt C",
+    "quantity": 1,
+    "unitPrice": 11.6,
+    "totalPrice": 11.6,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2003"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 1.85,
+       "taxRate": 19,
+       "price": 11.6
+      }
+     ]
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a23172fd8676109c02506ec04ef333",
+    "createdAt": "2026-12-01T11:52:29.371+00:00",
+    "paymentMethod": {
+     "technicalName": "swag_paypal_paypal",
+     "name": "PayPal"
+    },
+    "stateMachineState": {
+     "technicalName": "unconfirmed",
+     "name": "Unbestätigt"
+    },
+    "customFields": {
+     "swag_paypal_order_id": "2TE00002ST000002P",
+     "swag_paypal_is_sandbox": true,
+     "swag_paypal_partner_attribution_id": "shopwareAG_Cart_Shopware6_PPCP"
+    },
+    "amount": {
+     "totalPrice": 19.75
+    }
+   }
+  ]
+ },
+ "10031": {
+  "id": "01a23172fd8676669c02506ec0a85805",
+  "orderNumber": "10031",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:52:29.317+00:00",
+  "amountTotal": 19.75,
+  "amountNet": 16.6,
+  "positionPrice": 11.6,
+  "taxStatus": "gross",
+  "shippingTotal": 8.15,
+  "customerComment": null,
+  "primaryOrderDeliveryId": "01a23172fd86752b9c02506ebfbbbbcf",
+  "primaryOrderTransactionId": "01a23172fd8676109c02506ec04ef333",
+  "price": {
+   "netPrice": 16.6,
+   "totalPrice": 19.75,
+   "positionPrice": 11.6,
+   "calculatedTaxes": [
+    {
+     "tax": 3.15,
+     "taxRate": 19,
+     "price": 19.75
+    }
+   ]
+  },
+  "stateMachineState": {
+   "technicalName": "open"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "75323e7569aa45678618c513c4cacee2",
+   "customerNumber": "TEST-P01",
+   "email": "c1.privat@example.com",
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "company": null,
+   "vatIds": null,
+   "salutation": {
+    "salutationKey": "not_specified",
+    "displayName": "Keine Angabe"
+   },
+   "customer": {
+    "guest": false,
+    "customerNumber": "TEST-P01"
+   }
+  },
+  "billingAddress": {
+   "id": "01a23172fd8673ba9c02506ebf61b5e8",
+   "company": null,
+   "department": null,
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "street": "Teststraße 1",
+   "additionalAddressLine1": null,
+   "additionalAddressLine2": null,
+   "zipcode": "30159",
+   "city": "Hannover",
+   "phoneNumber": "+49 511 0000001",
+   "country": {
+    "iso": "DE",
+    "name": "Deutschland"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a23172fd86752b9c02506ebfbbbbcf",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping",
+     "name": "Standardversand"
+    },
+    "shippingCosts": {
+     "unitPrice": 8.15,
+     "totalPrice": 8.15,
+     "calculatedTaxes": [
+      {
+       "tax": 1.3,
+       "taxRate": 19,
+       "price": 8.15
+      }
+     ]
+    },
+    "shippingOrderAddress": {
+     "id": "01a23172fd8673ba9c02506ebf61b5e8",
+     "company": null,
+     "department": null,
+     "firstName": "Testa",
+     "lastName": "Privatkunde",
+     "street": "Teststraße 1",
+     "additionalAddressLine1": null,
+     "additionalAddressLine2": null,
+     "zipcode": "30159",
+     "city": "Hannover",
+     "phoneNumber": "+49 511 0000001",
+     "country": {
+      "iso": "DE",
+      "name": "Deutschland"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a23172fd8671db9c02506ebf35b5e5",
+    "type": "product",
+    "productId": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
+    "label": "Testprodukt C",
+    "quantity": 1,
+    "unitPrice": 11.6,
+    "totalPrice": 11.6,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2003"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 1.85,
+       "taxRate": 19,
+       "price": 11.6
+      }
+     ]
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a23172fd8676109c02506ec04ef333",
+    "createdAt": "2026-12-01T11:52:29.371+00:00",
+    "paymentMethod": {
+     "technicalName": "swag_paypal_paypal",
+     "name": "PayPal"
+    },
+    "stateMachineState": {
+     "technicalName": "paid",
+     "name": "Bezahlt"
+    },
+    "customFields": {
+     "swag_paypal_order_id": "2TE00002ST000002P",
+     "swag_paypal_is_sandbox": true,
+     "swag_paypal_partner_attribution_id": "shopwareAG_Cart_Shopware6_PPCP"
+    },
+    "amount": {
+     "totalPrice": 19.75
+    }
+   }
+  ]
+ },
+ "10036_before_cancel": {
+  "id": "01a2317337ca760486cbcb9c568aa284",
+  "orderNumber": "10036",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:52:44.233+00:00",
+  "amountTotal": 18.15,
+  "amountNet": 15.25,
+  "positionPrice": 10,
+  "taxStatus": "gross",
+  "shippingTotal": 8.15,
+  "customerComment": null,
+  "primaryOrderDeliveryId": "01a2317337ca746686cbcb9c55506d4b",
+  "primaryOrderTransactionId": "01a2317337ca758986cbcb9c55c0ec1f",
+  "price": {
+   "netPrice": 15.25,
+   "totalPrice": 18.15,
+   "positionPrice": 10,
+   "calculatedTaxes": [
+    {
+     "tax": 2.9,
+     "taxRate": 19,
+     "price": 18.15
+    }
+   ]
+  },
+  "stateMachineState": {
+   "technicalName": "open"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "75323e7569aa45678618c513c4cacee2",
+   "customerNumber": "TEST-P01",
+   "email": "c1.privat@example.com",
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "company": null,
+   "vatIds": null,
+   "salutation": {
+    "salutationKey": "not_specified",
+    "displayName": "Keine Angabe"
+   },
+   "customer": null
+  },
+  "billingAddress": {
+   "id": "01a2317337ca72b486cbcb9c54d52072",
+   "company": null,
+   "department": null,
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "street": "Teststraße 1",
+   "additionalAddressLine1": null,
+   "additionalAddressLine2": null,
+   "zipcode": "30159",
+   "city": "Hannover",
+   "phoneNumber": "+49 511 0000001",
+   "country": {
+    "iso": "DE",
+    "name": "Deutschland"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a2317337ca746686cbcb9c55506d4b",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping",
+     "name": "Standardversand"
+    },
+    "shippingCosts": {
+     "unitPrice": 8.15,
+     "totalPrice": 8.15,
+     "calculatedTaxes": [
+      {
+       "tax": 1.3,
+       "taxRate": 19,
+       "price": 8.15
+      }
+     ]
+    },
+    "shippingOrderAddress": {
+     "id": "01a2317337ca72b486cbcb9c54d52072",
+     "company": null,
+     "department": null,
+     "firstName": "Testa",
+     "lastName": "Privatkunde",
+     "street": "Teststraße 1",
+     "additionalAddressLine1": null,
+     "additionalAddressLine2": null,
+     "zipcode": "30159",
+     "city": "Hannover",
+     "phoneNumber": "+49 511 0000001",
+     "country": {
+      "iso": "DE",
+      "name": "Deutschland"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a2317337ca704186cbcb9c547946a6",
+    "type": "product",
+    "productId": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "label": "Testprodukt A",
+    "quantity": 1,
+    "unitPrice": 10,
+    "totalPrice": 10,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2002"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 1.6,
+       "taxRate": 19,
+       "price": 10
+      }
+     ]
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a2317337ca758986cbcb9c55c0ec1f",
+    "createdAt": "2026-12-01T11:52:44.267+00:00",
+    "paymentMethod": {
+     "technicalName": "payment_invoicepayment",
+     "name": "Rechnung"
+    },
+    "stateMachineState": {
+     "technicalName": "open",
+     "name": "Offen"
+    },
+    "customFields": null,
+    "amount": {
+     "totalPrice": 18.15
+    }
+   }
+  ]
+ },
+ "10036": {
+  "id": "01a2317337ca760486cbcb9c568aa284",
+  "orderNumber": "10036",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:52:44.233+00:00",
+  "amountTotal": 18.15,
+  "amountNet": 15.25,
+  "positionPrice": 10,
+  "taxStatus": "gross",
+  "shippingTotal": 8.15,
+  "customerComment": null,
+  "primaryOrderDeliveryId": "01a2317337ca746686cbcb9c55506d4b",
+  "primaryOrderTransactionId": "01a2317337ca758986cbcb9c55c0ec1f",
+  "price": {
+   "netPrice": 15.25,
+   "totalPrice": 18.15,
+   "positionPrice": 10,
+   "calculatedTaxes": [
+    {
+     "tax": 2.9,
+     "taxRate": 19,
+     "price": 18.15
+    }
+   ]
+  },
+  "stateMachineState": {
+   "technicalName": "cancelled"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "75323e7569aa45678618c513c4cacee2",
+   "customerNumber": "TEST-P01",
+   "email": "c1.privat@example.com",
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "company": null,
+   "vatIds": null,
+   "salutation": {
+    "salutationKey": "not_specified",
+    "displayName": "Keine Angabe"
+   },
+   "customer": {
+    "guest": false,
+    "customerNumber": "TEST-P01"
+   }
+  },
+  "billingAddress": {
+   "id": "01a2317337ca72b486cbcb9c54d52072",
+   "company": null,
+   "department": null,
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "street": "Teststraße 1",
+   "additionalAddressLine1": null,
+   "additionalAddressLine2": null,
+   "zipcode": "30159",
+   "city": "Hannover",
+   "phoneNumber": "+49 511 0000001",
+   "country": {
+    "iso": "DE",
+    "name": "Deutschland"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a2317337ca746686cbcb9c55506d4b",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping",
+     "name": "Standardversand"
+    },
+    "shippingCosts": {
+     "unitPrice": 8.15,
+     "totalPrice": 8.15,
+     "calculatedTaxes": [
+      {
+       "tax": 1.3,
+       "taxRate": 19,
+       "price": 8.15
+      }
+     ]
+    },
+    "shippingOrderAddress": {
+     "id": "01a2317337ca72b486cbcb9c54d52072",
+     "company": null,
+     "department": null,
+     "firstName": "Testa",
+     "lastName": "Privatkunde",
+     "street": "Teststraße 1",
+     "additionalAddressLine1": null,
+     "additionalAddressLine2": null,
+     "zipcode": "30159",
+     "city": "Hannover",
+     "phoneNumber": "+49 511 0000001",
+     "country": {
+      "iso": "DE",
+      "name": "Deutschland"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a2317337ca704186cbcb9c547946a6",
+    "type": "product",
+    "productId": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "label": "Testprodukt A",
+    "quantity": 1,
+    "unitPrice": 10,
+    "totalPrice": 10,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2002"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 1.6,
+       "taxRate": 19,
+       "price": 10
+      }
+     ]
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a2317337ca758986cbcb9c55c0ec1f",
+    "createdAt": "2026-12-01T11:52:44.267+00:00",
+    "paymentMethod": {
+     "technicalName": "payment_invoicepayment",
+     "name": "Rechnung"
+    },
+    "stateMachineState": {
+     "technicalName": "open",
+     "name": "Offen"
+    },
+    "customFields": null,
+    "amount": {
+     "totalPrice": 18.15
+    }
+   }
+  ]
+ },
+ "10038_before_switch": {
+  "id": "01a23173477c701491b4d632d4d59868",
+  "orderNumber": "10038",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:52:48.251+00:00",
+  "amountTotal": 18.15,
+  "amountNet": 15.25,
+  "positionPrice": 10,
+  "taxStatus": "gross",
+  "shippingTotal": 8.15,
+  "customerComment": null,
+  "primaryOrderDeliveryId": "01a23173477b7ebc96629b0c28681ada",
+  "primaryOrderTransactionId": "01a23173477b7fba96629b0c29109636",
+  "price": {
+   "netPrice": 15.25,
+   "totalPrice": 18.15,
+   "positionPrice": 10,
+   "calculatedTaxes": [
+    {
+     "tax": 2.9,
+     "taxRate": 19,
+     "price": 18.15
+    }
+   ]
+  },
+  "stateMachineState": {
+   "technicalName": "open"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "75323e7569aa45678618c513c4cacee2",
+   "customerNumber": "TEST-P01",
+   "email": "c1.privat@example.com",
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "company": null,
+   "vatIds": null,
+   "salutation": {
+    "salutationKey": "not_specified",
+    "displayName": "Keine Angabe"
+   },
+   "customer": null
+  },
+  "billingAddress": {
+   "id": "01a23173477b7d8596629b0c281fa701",
+   "company": null,
+   "department": null,
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "street": "Teststraße 1",
+   "additionalAddressLine1": null,
+   "additionalAddressLine2": null,
+   "zipcode": "30159",
+   "city": "Hannover",
+   "phoneNumber": "+49 511 0000001",
+   "country": {
+    "iso": "DE",
+    "name": "Deutschland"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a23173477b7ebc96629b0c28681ada",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping",
+     "name": "Standardversand"
+    },
+    "shippingCosts": {
+     "unitPrice": 8.15,
+     "totalPrice": 8.15,
+     "calculatedTaxes": [
+      {
+       "tax": 1.3,
+       "taxRate": 19,
+       "price": 8.15
+      }
+     ]
+    },
+    "shippingOrderAddress": {
+     "id": "01a23173477b7d8596629b0c281fa701",
+     "company": null,
+     "department": null,
+     "firstName": "Testa",
+     "lastName": "Privatkunde",
+     "street": "Teststraße 1",
+     "additionalAddressLine1": null,
+     "additionalAddressLine2": null,
+     "zipcode": "30159",
+     "city": "Hannover",
+     "phoneNumber": "+49 511 0000001",
+     "country": {
+      "iso": "DE",
+      "name": "Deutschland"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a23173477b7bd296629b0c278e35cb",
+    "type": "product",
+    "productId": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "label": "Testprodukt A",
+    "quantity": 1,
+    "unitPrice": 10,
+    "totalPrice": 10,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2002"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 1.6,
+       "taxRate": 19,
+       "price": 10
+      }
+     ]
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a23173477b7fba96629b0c29109636",
+    "createdAt": "2026-12-01T11:52:48.277+00:00",
+    "paymentMethod": {
+     "technicalName": "payment_invoicepayment",
+     "name": "Rechnung"
+    },
+    "stateMachineState": {
+     "technicalName": "open",
+     "name": "Offen"
+    },
+    "customFields": null,
+    "amount": {
+     "totalPrice": 18.15
+    }
+   }
+  ]
+ },
+ "10038": {
+  "id": "01a23173477c701491b4d632d4d59868",
+  "orderNumber": "10038",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:52:48.251+00:00",
+  "amountTotal": 18.15,
+  "amountNet": 15.25,
+  "positionPrice": 10,
+  "taxStatus": "gross",
+  "shippingTotal": 8.15,
+  "customerComment": null,
+  "primaryOrderDeliveryId": "01a23173477b7ebc96629b0c28681ada",
+  "primaryOrderTransactionId": "01a2317397667466b74aa0d338d99bb2",
+  "price": {
+   "netPrice": 15.25,
+   "totalPrice": 18.15,
+   "positionPrice": 10,
+   "calculatedTaxes": [
+    {
+     "tax": 2.9,
+     "taxRate": 19,
+     "price": 18.15
+    }
+   ]
+  },
+  "stateMachineState": {
+   "technicalName": "open"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "75323e7569aa45678618c513c4cacee2",
+   "customerNumber": "TEST-P01",
+   "email": "c1.privat@example.com",
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "company": null,
+   "vatIds": null,
+   "salutation": {
+    "salutationKey": "not_specified",
+    "displayName": "Keine Angabe"
+   },
+   "customer": {
+    "guest": false,
+    "customerNumber": "TEST-P01"
+   }
+  },
+  "billingAddress": {
+   "id": "01a23173477b7d8596629b0c281fa701",
+   "company": null,
+   "department": null,
+   "firstName": "Testa",
+   "lastName": "Privatkunde",
+   "street": "Teststraße 1",
+   "additionalAddressLine1": null,
+   "additionalAddressLine2": null,
+   "zipcode": "30159",
+   "city": "Hannover",
+   "phoneNumber": "+49 511 0000001",
+   "country": {
+    "iso": "DE",
+    "name": "Deutschland"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a23173477b7ebc96629b0c28681ada",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping",
+     "name": "Standardversand"
+    },
+    "shippingCosts": {
+     "unitPrice": 8.15,
+     "totalPrice": 8.15,
+     "calculatedTaxes": [
+      {
+       "tax": 1.3,
+       "taxRate": 19,
+       "price": 8.15
+      }
+     ]
+    },
+    "shippingOrderAddress": {
+     "id": "01a23173477b7d8596629b0c281fa701",
+     "company": null,
+     "department": null,
+     "firstName": "Testa",
+     "lastName": "Privatkunde",
+     "street": "Teststraße 1",
+     "additionalAddressLine1": null,
+     "additionalAddressLine2": null,
+     "zipcode": "30159",
+     "city": "Hannover",
+     "phoneNumber": "+49 511 0000001",
+     "country": {
+      "iso": "DE",
+      "name": "Deutschland"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a23173477b7bd296629b0c278e35cb",
+    "type": "product",
+    "productId": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "label": "Testprodukt A",
+    "quantity": 1,
+    "unitPrice": 10,
+    "totalPrice": 10,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2002"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 1.6,
+       "taxRate": 19,
+       "price": 10
+      }
+     ]
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a23173477b7fba96629b0c29109636",
+    "createdAt": "2026-12-01T11:52:48.277+00:00",
+    "paymentMethod": {
+     "technicalName": "payment_invoicepayment",
+     "name": "Rechnung"
+    },
+    "stateMachineState": {
+     "technicalName": "cancelled",
+     "name": "Abgebrochen"
+    },
+    "customFields": null,
+    "amount": {
+     "totalPrice": 18.15
+    }
+   },
+   {
+    "id": "01a2317397667466b74aa0d338d99bb2",
+    "createdAt": "2026-12-01T11:53:08.787+00:00",
+    "paymentMethod": {
+     "technicalName": "payment_prepayment",
+     "name": "Vorauszahlung per Banküberweisung"
+    },
+    "stateMachineState": {
+     "technicalName": "open",
+     "name": "Offen"
+    },
+    "customFields": null,
+    "amount": {
+     "totalPrice": 18.15
+    }
+   }
+  ]
+ },
+ "10041": {
+  "id": "01a231743b6a769396ad7fbde7e8870b",
+  "orderNumber": "10041",
+  "salesChannelId": "cccccccccccccccccccccccccccccccc",
+  "orderDateTime": "2026-12-01T11:53:50.697+00:00",
+  "amountTotal": 40.56,
+  "amountNet": 33.8,
+  "positionPrice": 20.16,
+  "taxStatus": "gross",
+  "shippingTotal": 20.4,
+  "customerComment": null,
+  "primaryOrderDeliveryId": "01a231743b6a753396ad7fbde651a73e",
+  "primaryOrderTransactionId": "01a231743b6a763996ad7fbde71bfe46",
+  "price": {
+   "netPrice": 33.8,
+   "totalPrice": 40.56,
+   "positionPrice": 20.16,
+   "calculatedTaxes": [
+    {
+     "tax": 6.76,
+     "taxRate": 20,
+     "price": 40.56
+    }
+   ]
+  },
+  "stateMachineState": {
+   "technicalName": "open"
+  },
+  "currency": {
+   "isoCode": "EUR"
+  },
+  "language": {
+   "name": "Deutsch",
+   "locale": {
+    "code": "de-DE"
+   }
+  },
+  "orderCustomer": {
+   "customerId": "01a231742cbe79be8dcebf1b982e07f1",
+   "customerNumber": "TEST-B05",
+   "email": "c3c.ohne-uid@example.com",
+   "firstName": "Alois",
+   "lastName": "Ohneuid",
+   "company": "Ohne UID Handel OG",
+   "vatIds": null,
+   "salutation": {
+    "salutationKey": "mr",
+    "displayName": "Herr"
+   },
+   "customer": {
+    "guest": false,
+    "customerNumber": "TEST-B05"
+   }
+  },
+  "billingAddress": {
+   "id": "01a231743b6a73a596ad7fbde5f7746d",
+   "company": "Ohne UID Handel OG",
+   "department": null,
+   "firstName": "Alois",
+   "lastName": "Ohneuid",
+   "street": "Hauptplatz 2",
+   "additionalAddressLine1": null,
+   "additionalAddressLine2": null,
+   "zipcode": "8010",
+   "city": "Graz",
+   "phoneNumber": "+43 316 0000010",
+   "country": {
+    "iso": "AT",
+    "name": "Österreich"
+   }
+  },
+  "deliveries": [
+   {
+    "id": "01a231743b6a753396ad7fbde651a73e",
+    "stateMachineState": {
+     "technicalName": "open"
+    },
+    "shippingMethod": {
+     "technicalName": "standard_shipping_eu",
+     "name": "Versand EU"
+    },
+    "shippingCosts": {
+     "unitPrice": 20.4,
+     "totalPrice": 20.4,
+     "calculatedTaxes": [
+      {
+       "tax": 3.4,
+       "taxRate": 20,
+       "price": 20.4
+      }
+     ]
+    },
+    "shippingOrderAddress": {
+     "id": "01a231743b6a73a596ad7fbde5f7746d",
+     "company": "Ohne UID Handel OG",
+     "department": null,
+     "firstName": "Alois",
+     "lastName": "Ohneuid",
+     "street": "Hauptplatz 2",
+     "additionalAddressLine1": null,
+     "additionalAddressLine2": null,
+     "zipcode": "8010",
+     "city": "Graz",
+     "phoneNumber": "+43 316 0000010",
+     "country": {
+      "iso": "AT",
+      "name": "Österreich"
+     }
+    }
+   }
+  ],
+  "lineItems": [
+   {
+    "id": "01a231743b6a71c296ad7fbde5d1cf16",
+    "type": "product",
+    "productId": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "label": "Testprodukt A",
+    "quantity": 2,
+    "unitPrice": 10.08,
+    "totalPrice": 20.16,
+    "position": 1,
+    "parentId": null,
+    "payload": {
+     "productNumber": "TST-2002"
+    },
+    "price": {
+     "calculatedTaxes": [
+      {
+       "tax": 3.36,
+       "taxRate": 20,
+       "price": 20.16
+      }
+     ]
+    }
+   }
+  ],
+  "transactions": [
+   {
+    "id": "01a231743b6a763996ad7fbde71bfe46",
+    "createdAt": "2026-12-01T11:53:50.726+00:00",
+    "paymentMethod": {
+     "technicalName": "payment_prepayment",
+     "name": "Vorauszahlung per Banküberweisung"
+    },
+    "stateMachineState": {
+     "technicalName": "open",
+     "name": "Offen"
+    },
+    "customFields": null,
+    "amount": {
+     "totalPrice": 40.56
+    }
+   }
+  ]
+ }
+}

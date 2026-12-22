@@ -1,1 +1,1 @@
-ERPNext Shopware
+Shopware

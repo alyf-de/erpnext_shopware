@@ -1,0 +1,409 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "creation": "2026-11-30 15:54:12.666962",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "general_tab",
+  "enabled",
+  "column_break_enabled",
+  "site_name",
+  "connection_section",
+  "shop_url",
+  "sales_channel_id",
+  "column_break_credentials",
+  "access_key_id",
+  "secret",
+  "log_section",
+  "log_all_requests",
+  "column_break_log",
+  "show_log",
+  "products_tab",
+  "price_list",
+  "column_break_price_list",
+  "products_schedule_section",
+  "push_products",
+  "products_interval",
+  "column_break_products",
+  "products_last_run",
+  "maintains_section",
+  "maintain_images",
+  "maintain_cross_selling",
+  "column_break_maintains",
+  "maintain_categories",
+  "maintain_category_tree",
+  "maintain_properties",
+  "maintain_texts",
+  "taxes_section",
+  "taxes",
+  "languages_section",
+  "languages",
+  "orders_tab",
+  "shipping_item",
+  "column_break_shipping_item",
+  "orders_schedule_section",
+  "import_orders_from",
+  "orders_interval",
+  "push_order_status",
+  "column_break_orders",
+  "orders_last_run",
+  "payment_methods_section",
+  "payment_methods",
+  "stock_tab",
+  "push_stock",
+  "stock_interval",
+  "shop_warehouses",
+  "column_break_stock",
+  "stock_last_run"
+ ],
+ "fields": [
+  {
+   "fieldname": "general_tab",
+   "fieldtype": "Tab Break",
+   "label": "General"
+  },
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "column_break_enabled",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Stored when Enabled is ticked. The shop is only called from this site.",
+   "fieldname": "site_name",
+   "fieldtype": "Data",
+   "label": "Enabled on Site",
+   "read_only": 1,
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "connection_section",
+   "fieldtype": "Section Break",
+   "label": "Connection"
+  },
+  {
+   "fieldname": "shop_url",
+   "fieldtype": "Data",
+   "label": "Shop URL",
+   "mandatory_depends_on": "enabled",
+   "options": "URL"
+  },
+  {
+   "fieldname": "sales_channel_id",
+   "fieldtype": "Data",
+   "label": "Sales Channel ID",
+   "mandatory_depends_on": "enabled"
+  },
+  {
+   "fieldname": "column_break_credentials",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "access_key_id",
+   "fieldtype": "Data",
+   "label": "Access Key ID",
+   "mandatory_depends_on": "enabled"
+  },
+  {
+   "fieldname": "secret",
+   "fieldtype": "Password",
+   "label": "Secret",
+   "mandatory_depends_on": "enabled"
+  },
+  {
+   "fieldname": "log_section",
+   "fieldtype": "Section Break",
+   "label": "Log"
+  },
+  {
+   "default": "0",
+   "description": "Logs every request to the shop with its answer, not only writes and failures. The log then holds customer data and grows quickly. Meant for testing and troubleshooting.",
+   "fieldname": "log_all_requests",
+   "fieldtype": "Check",
+   "label": "Log All Requests",
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "column_break_log",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "show_log",
+   "fieldtype": "Button",
+   "label": "Show Log"
+  },
+  {
+   "fieldname": "products_tab",
+   "fieldtype": "Tab Break",
+   "label": "Products"
+  },
+  {
+   "description": "Prices from this list are synced to the shop.",
+   "fieldname": "price_list",
+   "fieldtype": "Link",
+   "label": "Price List",
+   "link_filters": "[[\"Price List\",\"selling\",\"=\",1],[\"Price List\",\"enabled\",\"=\",1]]",
+   "mandatory_depends_on": "enabled",
+   "options": "Price List",
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "column_break_price_list",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "products_schedule_section",
+   "fieldtype": "Section Break",
+   "label": "Product Transfer"
+  },
+  {
+   "default": "0",
+   "description": "Changed Items are sent to the shop at the interval set here. The first run sends every shop Item. Always sent: item number, name, price, tax, active, delivery time, restock time, closeout, maximum purchase, visibility in the sales channel and the variants with their options. The parts ticked under ERPNext Maintains are sent as well. While this is off, no product data is written to the shop, except with Transfer to Shop Now on an Item.",
+   "fieldname": "push_products",
+   "fieldtype": "Check",
+   "label": "Transfer Products Automatically",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "30",
+   "description": "How often changed Items are sent to the shop. Recommended: 30. A run without changes reads a few lists from the shop and writes nothing.",
+   "fieldname": "products_interval",
+   "fieldtype": "Int",
+   "label": "Interval in Minutes",
+   "non_negative": 1,
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "column_break_products",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "products_last_run",
+   "fieldtype": "Datetime",
+   "label": "Last Run",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "description": "The parts of a product the transfer sends in addition to the data it always sends, listed at Transfer Products Automatically. A part not ticked stays as it is in the shop. Before ticking one, untick Transfer Products Automatically.",
+   "fieldname": "maintains_section",
+   "fieldtype": "Section Break",
+   "label": "ERPNext Maintains"
+  },
+  {
+   "default": "0",
+   "description": "The Shop Images of an Item with their alt texts and titles. Before the next transfer, run Link Existing Products and then Compare Products with Shop: the transfer removes from the shop what the Item does not have.",
+   "fieldname": "maintain_images",
+   "fieldtype": "Check",
+   "label": "Images",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "0",
+   "description": "The Shop Cross-Selling lists of an Item. The shop's dynamic lists stay. Before the next transfer, run Link Existing Products and then Compare Products with Shop: the transfer removes from the shop what the Item does not have.",
+   "fieldname": "maintain_cross_selling",
+   "fieldtype": "Check",
+   "label": "Cross-Selling",
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "column_break_maintains",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "description": "The Shop Categories of an Item. Before the next transfer, run Compare Products with Shop: the transfer removes the product from every category the Item does not have.",
+   "fieldname": "maintain_categories",
+   "fieldtype": "Check",
+   "label": "Categories",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "0",
+   "description": "Names, texts, parent, order, active and visibility of the Shop Categories. A Shop Category created in ERPNext is created in the shop by the next transfer. A category only the shop has keeps everything but its place among its siblings. Before the next transfer, run Link Existing Products and then Compare Products with Shop. Renaming or moving a category changes its address in the shop; the old address redirects.",
+   "fieldname": "maintain_category_tree",
+   "fieldtype": "Check",
+   "label": "Category Tree",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "0",
+   "description": "The Shop Properties of an Item. The options of a variant are always transferred. Before the next transfer, run Link Existing Products and then Compare Products with Shop: the transfer removes from the shop what the Item does not have.",
+   "fieldname": "maintain_properties",
+   "fieldtype": "Check",
+   "label": "Properties",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "0",
+   "description": "Description, meta title and meta description in all languages. The name is always transferred. Before the next transfer, run Link Existing Products and then Compare Products with Shop: a text the Item does not have is emptied in the shop.",
+   "fieldname": "maintain_texts",
+   "fieldtype": "Check",
+   "label": "Description and SEO Texts",
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "taxes_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "Which tax a product gets in the shop, by the Item Tax Template of the Item or its Item Groups. A row without a template is the rate for all other Items.",
+   "fieldname": "taxes",
+   "fieldtype": "Table",
+   "label": "Taxes",
+   "options": "Shopware Tax"
+  },
+  {
+   "fieldname": "languages_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "languages",
+   "fieldtype": "Table",
+   "label": "Supported Languages",
+   "options": "Shopware Language"
+  },
+  {
+   "fieldname": "orders_tab",
+   "fieldtype": "Tab Break",
+   "label": "Orders"
+  },
+  {
+   "fieldname": "shipping_item",
+   "fieldtype": "Link",
+   "label": "Shipping Item",
+   "link_filters": "[[\"Item\",\"is_stock_item\",\"=\",0]]",
+   "options": "Item"
+  },
+  {
+   "fieldname": "column_break_shipping_item",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "orders_schedule_section",
+   "fieldtype": "Section Break",
+   "label": "Order Import"
+  },
+  {
+   "description": "Open orders of the sales channel placed from this moment are imported. Empty: no import.",
+   "fieldname": "import_orders_from",
+   "fieldtype": "Datetime",
+   "label": "Import Orders Placed From",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "15",
+   "description": "How often open shop orders are imported and the imported ones brought up to date. Recommended: 15. A shorter interval shows a new order sooner and uses more computing time.",
+   "fieldname": "orders_interval",
+   "fieldtype": "Int",
+   "label": "Interval in Minutes",
+   "non_negative": 1,
+   "show_description_on_click": 1
+  },
+  {
+   "default": "0",
+   "description": "The state of every imported order is written to the shop at the interval set here: in progress once its Sales Order is submitted, partially shipped or shipped as it is delivered, completed once it is fully delivered or the Sales Order is closed, cancelled when it is rejected. The shop sends its status e-mails to the customer. When this is switched on, every imported order whose state in the shop lags behind is brought up to date on the next run. While this is off, no order state is written to the shop.",
+   "fieldname": "push_order_status",
+   "fieldtype": "Check",
+   "label": "Transfer Order Status Automatically",
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "column_break_orders",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "orders_last_run",
+   "fieldtype": "Datetime",
+   "label": "Last Run",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_methods_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "payment_methods",
+   "fieldtype": "Table",
+   "label": "Payment Methods",
+   "options": "Shopware Payment Method"
+  },
+  {
+   "fieldname": "stock_tab",
+   "fieldtype": "Tab Break",
+   "label": "Stock"
+  },
+  {
+   "default": "0",
+   "description": "The stock that can be sold is sent to the shop for every linked stock Item whose number changed: the stock in the Shop Warehouses, less reserved quantities and open shop orders.",
+   "fieldname": "push_stock",
+   "fieldtype": "Check",
+   "label": "Transfer Stock Automatically",
+   "show_description_on_click": 1
+  },
+  {
+   "default": "15",
+   "description": "How often the stock that can be sold is sent to the shop. Recommended: 15. Until the next run the shop keeps selling stock that ERPNext has given away elsewhere. Every run imports the orders first. A run without changes sends nothing.",
+   "fieldname": "stock_interval",
+   "fieldtype": "Int",
+   "label": "Interval in Minutes",
+   "non_negative": 1,
+   "show_description_on_click": 1
+  },
+  {
+   "description": "The shop sells the stock in these warehouses and in all warehouses below them.",
+   "fieldname": "shop_warehouses",
+   "fieldtype": "Table MultiSelect",
+   "label": "Shop Warehouses",
+   "mandatory_depends_on": "push_stock",
+   "options": "Shopware Warehouse",
+   "show_description_on_click": 1
+  },
+  {
+   "fieldname": "column_break_stock",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "stock_last_run",
+   "fieldtype": "Datetime",
+   "label": "Last Run",
+   "no_copy": 1,
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-11 21:19:48.723903",
+ "modified_by": "Administrator",
+ "module": "Shopware",
+ "name": "Shopware Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

@@ -1,0 +1,40 @@
+.translation-overview {
+	overflow-x: auto;
+}
+
+/* separate borders: collapsed ones stay behind when a sticky cell moves */
+.translation-overview table {
+	table-layout: fixed;
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 0;
+	border-width: 1px 0 0 1px;
+}
+
+.translation-overview th,
+.translation-overview td {
+	border-width: 0 1px 1px 0;
+}
+
+.translation-overview td {
+	overflow-wrap: anywhere;
+}
+
+/* document and field stay in view while the languages scroll */
+.translation-overview tr > :nth-child(-n + 2) {
+	position: sticky;
+	z-index: 1;
+	background: var(--fg-color);
+}
+
+.translation-overview tr > :nth-child(1) {
+	left: 0;
+}
+
+.translation-overview tr > :nth-child(2) {
+	left: 200px;
+}
+
+.translation-overview textarea {
+	resize: vertical;
+}

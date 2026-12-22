@@ -1,0 +1,1749 @@
+# Translations template for ERPNext Shopware.
+# Copyright (C) 2026 ALYF GmbH
+# This file is distributed under the same license as the ERPNext Shopware project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ERPNext Shopware VERSION\n"
+"Report-Msgid-Bugs-To: hallo@alyf.de\n"
+"POT-Creation-Date: 2026-12-19 20:43+0053\n"
+"PO-Revision-Date: 2026-12-19 20:43+0053\n"
+"Last-Translator: hallo@alyf.de\n"
+"Language-Team: hallo@alyf.de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:6
+msgid "(Preview)"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:188
+msgid "0 = unlimited"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:296
+#, python-brace-format
+msgid "1 difference: {0}"
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:652
+msgid "A Customer can only be created for a new order."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.py:42
+msgid "A Shopware Category ID has 32 characters, each 0-9 or a-f."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:170
+msgid "A payment is not refunded."
+msgstr ""
+
+#. Description of the 'Paid in Shop' (Check) field in DocType 'Shopware Payment
+#. Method'
+#: erpnext_shopware/shopware/doctype/shopware_payment_method/shopware_payment_method.json:26
+msgid "A payment provider collects the money at checkout. Such orders are imported once paid or authorized."
+msgstr ""
+
+#. Label of the access_key_id (Data) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:110
+msgid "Access Key ID"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:34
+#: erpnext_shopware/shopware/item.py:36
+msgid "Active in the Shop"
+msgstr ""
+
+#: erpnext_shopware/public/js/item_list.js:32
+#: erpnext_shopware/public/js/item_list.js:33
+msgid "Add to Shop Category"
+msgstr ""
+
+#. Label of the billing_additional_line_1 (Data) field in DocType 'Shopware
+#. Order'
+#. Label of the shipping_additional_line_1 (Data) field in DocType 'Shopware
+#. Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:367
+msgid "Additional Line 1"
+msgstr ""
+
+#. Label of the billing_additional_line_2 (Data) field in DocType 'Shopware
+#. Order'
+#. Label of the shipping_additional_line_2 (Data) field in DocType 'Shopware
+#. Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:374
+msgid "Additional Line 2"
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:353
+msgid "Additional Lines"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:751
+msgid "Already converted"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:140
+msgid "Already linked"
+msgstr ""
+
+#. Label of the alt (Data) field in DocType 'Item Shop Image'
+#: erpnext_shopware/shopware/doctype/item_shop_image/item_shop_image.json:29
+msgid "Alt Text"
+msgstr ""
+
+#. Description of the 'Mutual' (Check) field in DocType 'Shopware Cross-Selling
+#. Group'
+#: erpnext_shopware/shopware/doctype/shopware_cross_selling_group/shopware_cross_selling_group.json:32
+msgid "An Item listed in this group lists the Item that lists it, in the same group."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:29
+msgid "An interval must be a multiple of 5 minutes."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:631
+#, python-brace-format
+msgid "An order with the status {0} cannot be rejected."
+msgstr ""
+
+#. Label of the items_section (Section Break) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:266
+msgid "Assign Items"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:293
+msgid "Attribute value already linked"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:291
+msgid "Attribute value created"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:301
+msgid "Attribute value linked"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:153
+msgid "Availability"
+msgstr ""
+
+#. Option for the 'Status' (Select) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:136
+msgid "Cancelled in Shop"
+msgstr ""
+
+#. Label of the maintain_categories (Check) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/custom_fields.py:106
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:224
+msgid "Categories"
+msgstr ""
+
+#: erpnext_shopware/shopware/category.py:108
+msgid "Categories with differences"
+msgstr ""
+
+#. Label of the maintain_category_tree (Check) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:232
+msgid "Category Tree"
+msgstr ""
+
+#: erpnext_shopware/shopware/category.py:107
+msgid "Category differences that change an address"
+msgstr ""
+
+#. Description of the 'Transfer Products Automatically' (Check) field in
+#. DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:167
+msgid "Changed Items are sent to the shop at the interval set here. The first run sends every shop Item. Always sent: item number, name, price, tax, active, delivery time, restock time, closeout, maximum purchase, visibility in the sales channel and the variants with their options. The parts ticked under ERPNext Maintains are sent as well. While this is off, no product data is written to the shop, except with Transfer to Shop Now on an Item."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:999
+msgid "Changes the Address"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.js:24
+msgid "Check Connection"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:178
+msgid "Closeout"
+msgstr ""
+
+#. Description of the 'Shop Locale' (Data) field in DocType 'Shopware Language'
+#: erpnext_shopware/shopware/doctype/shopware_language/shopware_language.json:24
+msgid "Code of the language's locale in the shop, e.g. en-GB"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.js:36
+msgid "Compare Products with Shop"
+msgstr ""
+
+#. Label of the comparison_section (Section Break) field in DocType 'Shopware
+#. Order'
+#. Label of the comparison_html (HTML) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:254
+msgid "Comparison"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.js:41
+msgid "Comparison started. You get a message when it is done."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:906
+msgid "Comparison with the shop done. The result file is attached to the Shopware Settings."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:90
+#, python-brace-format
+msgid "Connected to Shopware {0}, sales channel {1}."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:755
+msgid "Converted differently, not changed"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:785
+msgid "Converted to template and variants"
+msgstr ""
+
+#. Label of the create_customer (Button) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:63
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:227
+msgid "Create Customer"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:149
+msgid "Create the Sales Order with ERPNext's values?"
+msgstr ""
+
+#. Label of the maintain_cross_selling (Check) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/custom_fields.py:137
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:212
+msgid "Cross-Selling"
+msgstr ""
+
+#. Label of the cross_selling_group (Link) field in DocType 'Item Shop
+#. Cross-Selling'
+#: erpnext_shopware/shopware/doctype/item_shop_cross_selling/item_shop_cross_selling.json:18
+msgid "Cross-Selling Group"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:504
+msgid "Cross-selling list not imported"
+msgstr ""
+
+#. Label of the customer_comment (Small Text) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:181
+msgid "Customer Comment"
+msgstr ""
+
+#. Label of the customer_number (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:118
+msgid "Customer Number in Shop"
+msgstr ""
+
+#. Label of the customer_suggestions (HTML) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:221
+msgid "Customer Suggestions"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:236
+msgid "Customers with this e-mail address:"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:99
+msgid "Decides, with the address, which tax ERPNext applies."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.py:119
+msgid "Delete Anyway"
+msgstr ""
+
+#. Label of the delivery_id (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:629
+msgid "Delivery ID"
+msgstr ""
+
+#. Label of the delivery_state (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:580
+msgid "Delivery State"
+msgstr ""
+
+#. Label of the delivery_time_name (Data) field in DocType 'Shopware Delivery
+#. Time'
+#: erpnext_shopware/shopware/doctype/shopware_delivery_time/shopware_delivery_time.json:21
+msgid "Delivery Time"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:206
+msgid "Delivery time created"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:210
+msgid "Delivery time linked"
+msgstr ""
+
+#. Label of the description_hash (Data) field in DocType 'Shop Category'
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.json:117
+msgid "Description Hash"
+msgstr ""
+
+#. Label of the maintain_texts (Check) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:248
+msgid "Description and SEO Texts"
+msgstr ""
+
+#. Description of the 'Description and SEO Texts' (Check) field in DocType
+#. 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:245
+msgid "Description, meta title and meta description in all languages. The name is always transferred. Before the next transfer, run Link Existing Products and then Compare Products with Shop: a text the Item does not have is emptied in the shop."
+msgstr ""
+
+#. Label of the email (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:320
+#: erpnext_shopware/shopware/sales_order.py:319
+msgid "E-Mail"
+msgstr ""
+
+#. Label of the maintains_section (Section Break) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:197
+msgid "ERPNext Maintains"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:147
+msgid "ERPNext calculates differently from the shop:"
+msgstr ""
+
+#. Label of the site_name (Data) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:81
+msgid "Enabled on Site"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.js:8
+#, python-brace-format
+msgid "Enabled on site {0}, not on this one ({1}). No request is sent to the shop. To use it here, untick Enabled, save, tick it again and save."
+msgstr ""
+
+#. Description of the 'Mode of Payment' (Link) field in DocType 'Shopware
+#. Payment Method'
+#: erpnext_shopware/shopware/doctype/shopware_payment_method/shopware_payment_method.json:40
+msgid "For Paid in Shop: a paid order gets a Payment Entry into the default account of this Mode of Payment. Empty: no Payment Entry."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:633
+msgid "Give a reason for the rejection."
+msgstr ""
+
+#. Label of the is_guest (Check) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:126
+msgid "Guest"
+msgstr ""
+
+#. Label of the is_group (Check) field in DocType 'Shop Category'
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.json:125
+msgid "Has Subcategories"
+msgstr ""
+
+#. Description of the 'Interval in Minutes' (Int) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:175
+msgid "How often changed Items are sent to the shop. Recommended: 30. A run without changes reads a few lists from the shop and writes nothing."
+msgstr ""
+
+#. Description of the 'Interval in Minutes' (Int) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:302
+msgid "How often open shop orders are imported and the imported ones brought up to date. Recommended: 15. A shorter interval shows a new order sooner and uses more computing time."
+msgstr ""
+
+#. Description of the 'Interval in Minutes' (Int) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:353
+msgid "How often the stock that can be sold is sent to the shop. Recommended: 15. Until the next run the shop keeps selling stock that ERPNext has given away elsewhere. Every run imports the orders first. A run without changes sends nothing."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:135
+#, python-brace-format
+msgid "ID already on Item {0}"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:130 erpnext_shopware/shopware/link.py:136
+#: erpnext_shopware/shopware/link.py:258 erpnext_shopware/shopware/link.py:298
+msgid "ID mismatch, not changed"
+msgstr ""
+
+#. Description of the 'Country' (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:393
+msgid "ISO code"
+msgstr ""
+
+#. Description of the 'Billing Address' (Link) field in DocType 'Shopware
+#. Order'
+#. Description of the 'Shipping Address' (Link) field in DocType 'Shopware
+#. Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:234
+msgid "If empty, it is created with the Sales Order."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:693
+#, python-brace-format
+msgid "Image {0}, {1}"
+msgstr ""
+
+#. Label of the import_orders_from (Datetime) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:297
+msgid "Import Orders Placed From"
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:645
+#, python-brace-format
+msgid "In the shop the product is a parent product, in ERPNext a variant of {0}."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:649
+#, python-brace-format
+msgid "In the shop the product is a variant of another parent product than {0}."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:657
+msgid "In the shop the product is a variant or a parent product, in ERPNext neither. Link Existing Products converts the shop's variants."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:654
+msgid "In the shop the product is a variant, in ERPNext a template."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:506
+#, python-brace-format
+msgid "Inactive in the shop: {0}"
+msgstr ""
+
+#. Label of the products_interval (Int) field in DocType 'Shopware Settings'
+#. Label of the orders_interval (Int) field in DocType 'Shopware Settings'
+#. Label of the stock_interval (Int) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:178
+msgid "Interval in Minutes"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:13
+#: erpnext_shopware/shopware/item.py:36
+msgid "Is Shopware Item"
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:467
+msgid "Is recorded once the shop reports the payment as paid."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:469
+msgid "Is recorded when the Sales Order is submitted."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:272
+msgid "Item Attribute already linked"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:267
+msgid "Item Attribute created"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:269
+msgid "Item Attribute linked"
+msgstr ""
+
+#: erpnext_shopware/shopware/properties.py:120
+#, python-brace-format
+msgid "Item Attribute {0} could not be transferred to the shop: {1}"
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:473
+#, python-brace-format
+msgid "Item Attribute {0} is numeric; the shop has no options for it."
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/item_shop_category/item_shop_category.json:30
+msgid "Item Shop Category"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/item_shop_cross_selling/item_shop_cross_selling.json:46
+msgid "Item Shop Cross-Selling"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/item_shop_image/item_shop_image.json:56
+msgid "Item Shop Image"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/item_shop_property/item_shop_property.json:39
+msgid "Item Shop Property"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:124
+msgid "Item without shop product"
+msgstr ""
+
+#: erpnext_shopware/shopware/item.py:56
+#, python-brace-format
+msgid "Item {0} already has the product number {1} in the shop."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.py:166
+#, python-brace-format
+msgid "Item {0} could not be saved. No Item was changed."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:982
+msgid "Items with differences"
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:982
+msgid "Items without differences"
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:463
+#, python-brace-format
+msgid "Its template {0} is not a shop Item."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:671
+#, python-brace-format
+msgid "Its template {0} is not in the shop yet. Transfer the template first."
+msgstr ""
+
+#. Label of the keywords (Small Text) field in DocType 'Shop Category'
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.json:151
+msgid "Keywords"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:64
+msgid "Last Transferred to Shop"
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:386
+#, python-brace-format
+msgid "Line {0}"
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:385
+msgid "Lines"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.js:29
+msgid "Link Existing Products"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.js:33
+msgid "Linking started. You get a message when it is done."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:41
+msgid "Linking the shop products failed, see the Error Log."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:97
+msgid "Linking the shop products is still running."
+msgstr ""
+
+#. Description of the 'Language' (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:585
+msgid "Locale code"
+msgstr ""
+
+#. Label of the log_all_requests (Check) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:129
+msgid "Log All Requests"
+msgstr ""
+
+#. Description of the 'Log All Requests' (Check) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:126
+msgid "Logs every request to the shop with its answer, not only writes and failures. The log then holds customer data and grows quickly. Meant for testing and troubleshooting."
+msgstr ""
+
+#. Label of the sales_order_section (Section Break) field in DocType 'Shopware
+#. Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:206
+msgid "Map to ERPNext"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:184
+msgid "Max. Purchase Quantity"
+msgstr ""
+
+#: erpnext_shopware/shopware/page/shopware_translation_overview/shopware_translation_overview.js:111
+msgid "Missing in Any Language"
+msgstr ""
+
+#: erpnext_shopware/shopware/page/shopware_translation_overview/shopware_translation_overview.js:113
+#, python-brace-format
+msgid "Missing in {0}"
+msgstr ""
+
+#. Label of the mutual (Check) field in DocType 'Shopware Cross-Selling Group'
+#: erpnext_shopware/shopware/doctype/shopware_cross_selling_group/shopware_cross_selling_group.json:36
+msgid "Mutual"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:509
+#, python-brace-format
+msgid "Name empty, too long or with < or >: {0}"
+msgstr ""
+
+#. Description of the 'Category Tree' (Check) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:229
+msgid "Names, texts, parent, order, active and visibility of the Shop Categories. A Shop Category created in ERPNext is created in the shop by the next transfer. A category only the shop has keeps everything but its place among its siblings. Before the next transfer, run Link Existing Products and then Compare Products with Shop. Renaming or moving a category changes its address in the shop; the old address redirects."
+msgstr ""
+
+#: erpnext_shopware/shopware/category.py:108
+msgid "New categories"
+msgstr ""
+
+#: erpnext_shopware/shopware/category.py:242
+msgid "New category"
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:939
+#: erpnext_shopware/shopware/product.py:940
+msgid "New product"
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:250
+msgid "No Customer is set."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.js:76
+msgid "No Items"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:250
+msgid "No Sales Order can be created yet:"
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:603
+msgid "No Sales Order created"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:292
+msgid "No differences."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:729
+#, python-brace-format
+msgid "No linked shop Item for product number {0}"
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:419
+#, python-brace-format
+msgid "No price in price list {0}."
+msgstr ""
+
+#: erpnext_shopware/shopware/page/shopware_translation_overview/shopware_translation_overview.js:86
+msgid "No texts match the filters."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:416
+#, python-brace-format
+msgid "No variant that is a shop Item has a price in price list {0}."
+msgstr ""
+
+#: erpnext_shopware/shopware/translation.py:202
+#, python-brace-format
+msgid "Not a text of {0} {1}."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.py:170
+#, python-brace-format
+msgid "Not changed, you may not edit these Items: {0}"
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:471
+msgid "Not recorded."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:462
+#, python-brace-format
+msgid "Not recorded: the payment is in {0}, the account {1} in {2}."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.py:53
+msgid "Nothing can be changed once a Sales Order exists."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:162
+msgid "Nothing changes in the shop: cancel the order there by hand."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.py:55
+msgid "Only Customer, Billing Address, Shipping Address and the Items can be changed."
+msgstr ""
+
+#. Description of the 'Import Orders Placed From' (Datetime) field in DocType
+#. 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:294
+msgid "Open orders of the sales channel placed from this moment are imported. Empty: no import."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:737
+#, python-brace-format
+msgid "Options without Item Attribute value: {0}"
+msgstr ""
+
+#. Label of the orders_schedule_section (Section Break) field in DocType
+#. 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:291
+msgid "Order Import"
+msgstr ""
+
+#. Label of the order_number (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:103
+msgid "Order Number"
+msgstr ""
+
+#. Label of the order_state (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:573
+msgid "Order State"
+msgstr ""
+
+#. Label of the shop_section (Section Break) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:284
+msgid "Order as Sent by the Shop"
+msgstr ""
+
+#. Label of the paid_on (Datetime) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:560
+msgid "Paid On"
+msgstr ""
+
+#. Label of the paid_in_shop (Check) field in DocType 'Shopware Payment Method'
+#: erpnext_shopware/shopware/doctype/shopware_payment_method/shopware_payment_method.json:30
+msgid "Paid in Shop"
+msgstr ""
+
+#. Label of the parent_shop_category (Link) field in DocType 'Shop Category'
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.json:74
+msgid "Parent Category"
+msgstr ""
+
+#. Label of the parent_category_name (Data) field in DocType 'Shop Category'
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.json:157
+msgid "Parent Category (Name)"
+msgstr ""
+
+#. Label of the payment_method (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:539
+msgid "Payment Method Technical Name"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:69
+#, python-brace-format
+msgid "Payment Methods, row {0}: Mode of Payment {1} has no default account for company {2}."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:63
+#, python-brace-format
+msgid "Payment Methods, row {0}: a Mode of Payment is only for a method Paid in Shop."
+msgstr ""
+
+#. Label of the payment_state_name (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:154
+msgid "Payment State"
+msgstr ""
+
+#. Label of the payment_state (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:546
+msgid "Payment State Technical Name"
+msgstr ""
+
+#: erpnext_shopware/shopware/order.py:370
+#: erpnext_shopware/shopware/sales_order.py:269
+#, python-brace-format
+msgid "Payment method {0} is missing from the Shopware Settings."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:360
+msgid "Postal Code and City"
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:428
+msgid "Prices and amounts are gross, as on the Sales Order."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:577
+msgid "Prices and amounts are gross, as sent by the shop."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:429
+msgid "Prices and amounts are net, as on the Sales Order."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:579
+msgid "Prices and amounts are net, as sent by the shop."
+msgstr ""
+
+#. Description of the 'Price List' (Link) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:147
+msgid "Prices from this list are synced to the shop."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:422
+#, python-brace-format
+msgid "Prices in more than one unit in price list {0}: {1}."
+msgstr ""
+
+#. Label of the product_number (Data) field in DocType 'Shopware Order Item'
+#: erpnext_shopware/shopware/doctype/shopware_order_item/shopware_order_item.json:35
+msgid "Product Number"
+msgstr ""
+
+#. Label of the products_schedule_section (Section Break) field in DocType
+#. 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:163
+msgid "Product Transfer"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:60
+msgid "Product number in the shop; set to the Item Code if left empty."
+msgstr ""
+
+#. Label of the maintain_properties (Check) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/custom_fields.py:124
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:240
+msgid "Properties"
+msgstr ""
+
+#. Label of the raw_order_section (Section Break) field in DocType 'Shopware
+#. Order'
+#. Label of the raw_order (JSON) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:637
+msgid "Raw Order"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:131
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:174
+msgctxt "Shopware Order"
+msgid "Reject"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:164
+msgid "Reject Shop Order"
+msgstr ""
+
+#. Label of the reject_reason (Small Text) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:188
+msgid "Rejection Reason"
+msgstr ""
+
+#: erpnext_shopware/public/js/item_list.js:35
+#: erpnext_shopware/public/js/item_list.js:36
+msgid "Remove from Shop Category"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:166
+msgid "Restock Time in Days"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:202
+msgid "Row 1 is the main image."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:259
+#, python-brace-format
+msgid "Row {0} in Assign Items: Item {1} needs exactly one price valid today in price list {2}."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:252
+#, python-brace-format
+msgid "Row {0} in Assign Items: no Item is set."
+msgstr ""
+
+#: erpnext_shopware/public/js/translations.js:20
+#, python-brace-format
+msgid "Row {0}, {1}: {2}"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:208
+msgid "SEO and Search"
+msgstr ""
+
+#. Label of the sales_channel_id (Data) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:100
+msgid "Sales Channel ID"
+msgstr ""
+
+#. Option for the 'Status' (Select) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:136
+msgid "Sales Order Created"
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:615
+#, python-brace-format
+msgid "Sales Order {0} was created although it differs from the shop: {1}"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:191
+msgid "Save to update the comparison."
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:232
+msgid "Search Keywords"
+msgstr ""
+
+#. Label of the secret (Password) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:116
+msgid "Secret"
+msgstr ""
+
+#: erpnext_shopware/shopware/stock.py:72
+msgid "Set Shop Warehouses and Import Orders Placed From and save first."
+msgstr ""
+
+#. Label of the shipping_cost (Currency) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:491
+msgid "Shipping Cost"
+msgstr ""
+
+#. Label of the shipping_item (Link) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:280
+msgid "Shipping Item"
+msgstr ""
+
+#. Label of the shipping_method_name (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:171
+msgid "Shipping Method"
+msgstr ""
+
+#. Label of the shipping_method (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:566
+msgid "Shipping Method Technical Name"
+msgstr ""
+
+#. Label of the shipping_tax (Currency) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:498
+msgid "Shipping Tax"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:112
+msgid "Shop Categories"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/public/js/item_list.js:9
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.json:184
+#: erpnext_shopware/shopware/product.py:994
+msgid "Shop Category"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.py:47
+#, python-brace-format
+msgid "Shop Category {0} already has this Shopware Category ID."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:486
+#, python-brace-format
+msgid "Shop Category {0} has no Shopware ID."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.py:62
+#, python-brace-format
+msgid "Shop Category {0} has the same name and the same parent category."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:413
+#, python-brace-format
+msgid "Shop Category {0}, {1}"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:143
+msgid "Shop Cross-Selling"
+msgstr ""
+
+#: erpnext_shopware/shopware/item.py:111
+msgid "Shop Cross-Selling: duplicate rows and rows listing the Item itself were removed."
+msgstr ""
+
+#. Label of the shop_customer_id (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:615
+msgid "Shop Customer ID"
+msgstr ""
+
+#. Label of the shop_data_tab (Tab Break) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:278
+msgid "Shop Data"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:198
+msgid "Shop Images"
+msgstr ""
+
+#: erpnext_shopware/shopware/media.py:90
+#, python-brace-format
+msgid "Shop Images, row {0}: the file type of {1} cannot be told from its address."
+msgstr ""
+
+#: erpnext_shopware/shopware/media.py:84
+#, python-brace-format
+msgid "Shop Images, row {0}: {1} is neither a File of this site nor a web address."
+msgstr ""
+
+#: erpnext_shopware/shopware/item.py:28
+msgid "Shop Images: repeated images were removed."
+msgstr ""
+
+#. Label of the locale (Data) field in DocType 'Shopware Language'
+#: erpnext_shopware/shopware/doctype/shopware_language/shopware_language.json:28
+msgid "Shop Locale"
+msgstr ""
+
+#: erpnext_shopware/public/js/item.js:111
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:42
+msgid "Shop Log"
+msgstr ""
+
+#. Label of the order_tab (Tab Break) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:97
+msgid "Shop Order"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:56
+msgid "Shop Product Number"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:130
+msgid "Shop Properties"
+msgstr ""
+
+#: erpnext_shopware/shopware/item.py:78
+#, python-brace-format
+msgid "Shop Properties, row {0}: {1} is not a value of Item Attribute {2}."
+msgstr ""
+
+#: erpnext_shopware/shopware/item.py:84
+#, python-brace-format
+msgid "Shop Properties, row {0}: {1} {2} is there twice."
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:28
+msgid "Shop Status"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:88
+msgid "Shop Stock Transfer Error"
+msgstr ""
+
+#. Label of the sync_error (Small Text) field in DocType 'Shop Category'
+#: erpnext_shopware/shopware/custom_fields.py:72
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.json:109
+msgid "Shop Transfer Error"
+msgstr ""
+
+#. Label of the shop_url (Data) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:93
+msgid "Shop URL"
+msgstr ""
+
+#. Label of the shop_warehouses (Table MultiSelect) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:364
+msgid "Shop Warehouses"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:400
+msgid "Shop category not found"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:565
+msgid "Shop cross-selling imported"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:563
+msgid "Shop cross-selling incomplete"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:638
+msgid "Shop images imported"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:627 erpnext_shopware/shopware/link.py:634
+msgid "Shop images not imported"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.py:116
+msgid "Shop not reached"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:171
+msgid "Shop product without Item"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:48
+msgid "Shop products linked. The result file is attached to the Shopware Settings."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:469
+msgid "Shop properties imported"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:468
+msgid "Shop properties incomplete"
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:20
+msgid "Shopware"
+msgstr ""
+
+#. Label of the shopware_id (Data) field in DocType 'Shop Category'
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.json:102
+msgid "Shopware Category ID"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/shopware_cross_selling_group/shopware_cross_selling_group.json:46
+msgid "Shopware Cross-Selling Group"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/shopware_delivery_time/shopware_delivery_time.json:41
+msgid "Shopware Delivery Time"
+msgstr ""
+
+#. Label of the shopware_id (Data) field in DocType 'Shopware Delivery Time'
+#. Label of the shopware_id (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/custom_fields.py:261
+#: erpnext_shopware/shopware/custom_fields.py:279
+#: erpnext_shopware/shopware/doctype/shopware_delivery_time/shopware_delivery_time.json:29
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:606
+#: erpnext_shopware/shopware/link.py:181
+#: erpnext_shopware/shopware/product.py:986
+#: erpnext_shopware/shopware/product.py:995
+msgid "Shopware ID"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/shopware_language/shopware_language.json:50
+msgid "Shopware Language"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/custom_fields.py:243
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:662
+msgid "Shopware Order"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/shopware_order_item/shopware_order_item.json:109
+msgid "Shopware Order Item"
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:701
+#, python-brace-format
+msgid "Shopware Order {0} already has a Sales Order."
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/shopware_payment_method/shopware_payment_method.json:56
+msgid "Shopware Payment Method"
+msgstr ""
+
+#. Label of the product_id (Data) field in DocType 'Shopware Order Item'
+#: erpnext_shopware/shopware/custom_fields.py:47
+#: erpnext_shopware/shopware/doctype/shopware_order_item/shopware_order_item.json:42
+msgid "Shopware Product ID"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:389
+msgid "Shopware Settings"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/shopware_tax/shopware_tax.json:36
+msgid "Shopware Tax"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/shopware_translation/shopware_translation.json:83
+msgid "Shopware Translation"
+msgstr ""
+
+#: erpnext_shopware/shopware/page/shopware_translation_overview/shopware_translation_overview.js:6
+msgid "Shopware Translation Overview"
+msgstr ""
+
+#: erpnext_shopware/public/js/translations.js:57
+#: erpnext_shopware/public/js/translations.js:112
+msgid "Shopware Translations"
+msgstr ""
+
+#: erpnext_shopware/public/js/translations.js:184
+#, python-brace-format
+msgid "Shopware Translations: {0}"
+msgstr ""
+
+#. Name of a DocType
+#: erpnext_shopware/shopware/doctype/shopware_warehouse/shopware_warehouse.json:30
+msgid "Shopware Warehouse"
+msgstr ""
+
+#. Label of the show_log (Button) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:139
+msgid "Show Log"
+msgstr ""
+
+#. Label of the shop_visible (Check) field in DocType 'Shop Category'
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.json:96
+msgid "Show in Navigation"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:261
+msgid "Skipped: numeric Item Attribute"
+msgstr ""
+
+#. Label of the status_error (Small Text) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:200
+msgid "Status Transfer Error"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:764
+#, python-brace-format
+msgid "Stock ledger entries exist for {0}"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.js:51
+msgid "Stock transfer started. You get a message when it is done."
+msgstr ""
+
+#: erpnext_shopware/shopware/stock.py:45
+#, python-brace-format
+msgid "Stock transferred to the shop for {0} products."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:257
+#, python-brace-format
+msgid "Stored on Item Attribute {0}: {1}"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:129
+#, python-brace-format
+msgid "Stored on the Item: {0}"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:295
+#, python-brace-format
+msgid "Stored on value {0} of Item Attribute {1}: {2}"
+msgstr ""
+
+#. Description of the 'Enabled on Site' (Data) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:78
+msgid "Stored when Enabled is ticked. The shop is only called from this site."
+msgstr ""
+
+#. Label of the billing_street (Data) field in DocType 'Shopware Order'
+#. Label of the shipping_street (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:360
+#: erpnext_shopware/shopware/sales_order.py:349
+msgid "Street"
+msgstr ""
+
+#: erpnext_shopware/public/js/sales_order.js:50
+msgid "Submit anyway?"
+msgstr ""
+
+#. Label of the languages (Table) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:269
+msgid "Supported Languages"
+msgstr ""
+
+#: erpnext_shopware/shopware/translation.py:53
+msgid "Supported Languages in Shopware Settings has no default language."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:45
+msgid "Supported Languages needs exactly one default language."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:42
+msgid "Supported Languages: each language and each locale only once."
+msgstr ""
+
+#. Label of the sync_error (Small Text) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:194
+msgid "Sync Error"
+msgstr ""
+
+#. Label of the tax_rate (Float) field in DocType 'Shopware Tax'
+#: erpnext_shopware/shopware/doctype/shopware_tax/shopware_tax.json:25
+msgid "Tax Rate in the Shop (%)"
+msgstr ""
+
+#. Label of the tax_status (Select) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:532
+msgid "Tax Status"
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:438
+msgid "Taxes in the Shopware Settings has no row for an Item Tax Template of the Item or its Item Groups, and none without a template."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:50
+msgid "Taxes: each Item Tax Template only once."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:52
+msgid "Taxes: only one row without an Item Tax Template."
+msgstr ""
+
+#. Label of the technical_section (Section Break) field in DocType 'Shopware
+#. Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:527
+msgid "Technical Data"
+msgstr ""
+
+#. Description of the 'Payment Method' (Data) field in DocType 'Shopware
+#. Payment Method'
+#: erpnext_shopware/shopware/doctype/shopware_payment_method/shopware_payment_method.json:17
+msgid "Technical name in the shop, e.g. payment_invoicepayment"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:754
+#, python-brace-format
+msgid "Template or variant in ERPNext already, differently: {0}"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:385 erpnext_shopware/shopware/link.py:419
+#: erpnext_shopware/shopware/link.py:696
+msgid "Text imported"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:378 erpnext_shopware/shopware/link.py:426
+msgid "Text kept"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:253 erpnext_shopware/shopware/link.py:281
+msgid "Text too long"
+msgstr ""
+
+#. Label of the section_texts (Section Break) field in DocType 'Shop Category'
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.json:131
+msgid "Texts and SEO"
+msgstr ""
+
+#: erpnext_shopware/public/js/sales_order.js:43
+#, python-brace-format
+msgid "The Sales Order differs from Shopware Order {0}:"
+msgstr ""
+
+#. Description of the 'Categories' (Check) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:221
+msgid "The Shop Categories of an Item. Before the next transfer, run Compare Products with Shop: the transfer removes the product from every category the Item does not have."
+msgstr ""
+
+#. Description of the 'Cross-Selling' (Check) field in DocType 'Shopware
+#. Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:209
+msgid "The Shop Cross-Selling lists of an Item. The shop's dynamic lists stay. Before the next transfer, run Link Existing Products and then Compare Products with Shop: the transfer removes from the shop what the Item does not have."
+msgstr ""
+
+#. Description of the 'Images' (Check) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:201
+msgid "The Shop Images of an Item with their alt texts and titles. Before the next transfer, run Link Existing Products and then Compare Products with Shop: the transfer removes from the shop what the Item does not have."
+msgstr ""
+
+#. Description of the 'Properties' (Check) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:237
+msgid "The Shop Properties of an Item. The options of a variant are always transferred. Before the next transfer, run Link Existing Products and then Compare Products with Shop: the transfer removes from the shop what the Item does not have."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.py:38
+msgid "The Shopware Category ID cannot be changed once it is set."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:691
+msgid "The Shopware Order of a Sales Order cannot be changed."
+msgstr ""
+
+#: erpnext_shopware/shopware/client.py:43
+msgid "The Shopware connection is not enabled."
+msgstr ""
+
+#: erpnext_shopware/shopware/client.py:47
+#, python-brace-format
+msgid "The Shopware connection was enabled on site {0}, not on this one. To use it here, untick Enabled, save, tick it again and save."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.py:83
+#, python-brace-format
+msgid "The category could not be read from the shop: {0}"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.py:114
+#, python-brace-format
+msgid "The category could not be switched off in the shop: {0}<br><br>Delete Anyway deletes it in ERPNext only. The category then stays in the shop as it is."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:899
+msgid "The comparison with the shop failed, see the Error Log."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:107
+msgid "The comparison with the shop is still running."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:86
+#, python-brace-format
+msgid "The connection check failed: {0}"
+msgstr ""
+
+#. Description of the 'Delivery Time' (Data) field in DocType 'Shopware
+#. Delivery Time'
+#: erpnext_shopware/shopware/doctype/shopware_delivery_time/shopware_delivery_time.json:17
+msgid "The name as in the shop."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:274
+msgid "The order has shipping costs, but the Shopware Settings have no Shipping Item."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:266
+msgid "The order is cancelled in the shop."
+msgstr ""
+
+#: erpnext_shopware/shopware/order.py:231
+msgid "The order is open in the shop again."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:168
+msgid "The order is then rejected and cannot be reopened."
+msgstr ""
+
+#: erpnext_shopware/shopware/order.py:235
+msgid "The order no longer exists in the shop."
+msgstr ""
+
+#: erpnext_shopware/shopware/custom_fields.py:147
+msgid "The order of the rows is the order in the shop."
+msgstr ""
+
+#: erpnext_shopware/shopware/order.py:284
+#: erpnext_shopware/shopware/sales_order.py:566
+msgid "The order was cancelled in the shop."
+msgstr ""
+
+#. Description of the 'ERPNext Maintains' (Section Break) field in DocType
+#. 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:194
+msgid "The parts of a product the transfer sends in addition to the data it always sends, listed at Transfer Products Automatically. A part not ticked stays as it is in the shop. Before ticking one, untick Transfer Products Automatically."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:272
+#, python-brace-format
+msgid "The payment is {0}, not paid or authorized."
+msgstr ""
+
+#: erpnext_shopware/shopware/order.py:279
+#, python-brace-format
+msgid "The payment method was changed in the shop from {0} to {1}."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:569
+#, python-brace-format
+msgid "The payment terms do not fit the payment method {0}."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:619
+#, python-brace-format
+msgid "The shop already has product number {0} under another ID: a product not linked yet. It is not created a second time; Link Existing Products links it."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.py:85
+msgid "The shop has no category with this Shopware Category ID."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:325
+#, python-brace-format
+msgid "The shop has no currency {0}."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:449
+#, python-brace-format
+msgid "The shop has no delivery time {0}."
+msgstr ""
+
+#: erpnext_shopware/shopware/client.py:206
+#, python-brace-format
+msgid "The shop has no language with locale {0}."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:89
+#, python-brace-format
+msgid "The shop has no sales channel with ID {0}."
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:442
+#, python-brace-format
+msgid "The shop has no tax rate of {0} %."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:161
+msgid "The shop order is cancelled on the next transfer and the shop informs the customer."
+msgstr ""
+
+#. Description of the 'Shop Warehouses' (Table MultiSelect) field in DocType
+#. 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:361
+msgid "The shop sells the stock in these warehouses and in all warehouses below them."
+msgstr ""
+
+#. Description of the 'Transfer Order Status Automatically' (Check) field in
+#. DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:311
+msgid "The state of every imported order is written to the shop at the interval set here: in progress once its Sales Order is submitted, partially shipped or shipped as it is delivered, completed once it is fully delivered or the Sales Order is closed, cancelled when it is rejected. The shop sends its status e-mails to the customer. When this is switched on, every imported order whose state in the shop lags behind is brought up to date on the next run. While this is off, no order state is written to the shop."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:248
+#, python-brace-format
+msgid "The status is {0}."
+msgstr ""
+
+#. Description of the 'Transfer Stock Automatically' (Check) field in DocType
+#. 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:345
+msgid "The stock that can be sold is sent to the shop for every linked stock Item whose number changed: the stock in the Shop Warehouses, less reserved quantities and open shop orders."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:121
+msgid "The stock transfer is still running."
+msgstr ""
+
+#: erpnext_shopware/shopware/stock.py:41
+msgid "The stock transfer to the shop failed, see the Error Log."
+msgstr ""
+
+#. Description of the 'Default' (Check) field in DocType 'Shopware Language'
+#: erpnext_shopware/shopware/doctype/shopware_language/shopware_language.json:34
+msgid "The texts of the records themselves are in this language"
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:466
+msgid "The variant has no attributes."
+msgstr ""
+
+#. Description of the 'Shopware Category ID' (Data) field in DocType 'Shop
+#. Category'
+#: erpnext_shopware/shopware/doctype/shop_category/shop_category.json:99
+msgid "To take over a category the shop already has, enter its ID. With Category Tree ticked, saving reads its texts from the shop. Fixed once set."
+msgstr ""
+
+#. Label of the push_order_status (Check) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:314
+msgid "Transfer Order Status Automatically"
+msgstr ""
+
+#. Label of the push_products (Check) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:170
+msgid "Transfer Products Automatically"
+msgstr ""
+
+#. Label of the push_stock (Check) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:348
+msgid "Transfer Stock Automatically"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.py:33
+msgid "Transfer Stock Automatically needs Shop Warehouses and Import Orders Placed From."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.js:46
+msgid "Transfer Stock Now"
+msgstr ""
+
+#: erpnext_shopware/public/js/item.js:127
+msgid "Transfer to Shop Now"
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:78
+msgid "Transfer to the shop failed"
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:80
+msgid "Transferred to the shop."
+msgstr ""
+
+#: erpnext_shopware/shopware/page/shopware_translation_overview/shopware_translation_overview.js:48
+msgid "Translation Missing"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.js:16
+msgid "Translation Overview"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:91
+#: erpnext_shopware/shopware/sales_order.py:323
+msgid "VAT ID"
+msgstr ""
+
+#. Label of the vat_ids (Data) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:327
+msgid "VAT IDs"
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:986
+#: erpnext_shopware/shopware/product.py:997
+msgid "Value in ERPNext"
+msgstr ""
+
+#: erpnext_shopware/shopware/product.py:986
+#: erpnext_shopware/shopware/product.py:998
+msgid "Value in the Shop"
+msgstr ""
+
+#: erpnext_shopware/shopware/item_attribute.py:31
+#, python-brace-format
+msgid "Value {0} cannot be removed: Item {1} carries it in its shop properties."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:726
+msgid "Variants not converted"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:778
+#, python-brace-format
+msgid "Variants: {0}"
+msgstr ""
+
+#. Description of the 'Taxes' (Table) field in DocType 'Shopware Settings'
+#: erpnext_shopware/shopware/doctype/shopware_settings/shopware_settings.json:256
+msgid "Which tax a product gets in the shop, by the Item Tax Template of the Item or its Item Groups. A row without a template is the rate for all other Items."
+msgstr ""
+
+#: erpnext_shopware/shopware/category.py:185
+msgid "With the next transfer, the address of this category and its subcategories changes in the shop. The old address redirects to the new one."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:783
+#, python-brace-format
+msgid "differs between the variants, the next save of the template overwrites it: {0}"
+msgstr ""
+
+#. Option for the 'Tax Status' (Select) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:533
+msgid "gross"
+msgstr ""
+
+#. Option for the 'Tax Status' (Select) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:533
+msgid "net"
+msgstr ""
+
+#. Option for the 'Type' (Select) field in DocType 'Shopware Order Item'
+#: erpnext_shopware/shopware/doctype/shopware_order_item/shopware_order_item.json:27
+msgid "other"
+msgstr ""
+
+#. Option for the 'Type' (Select) field in DocType 'Shopware Order Item'
+#: erpnext_shopware/shopware/doctype/shopware_order_item/shopware_order_item.json:27
+msgid "product"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:558
+#, python-brace-format
+msgid "products without Item: {0}"
+msgstr ""
+
+#. Option for the 'Type' (Select) field in DocType 'Shopware Order Item'
+#: erpnext_shopware/shopware/doctype/shopware_order_item/shopware_order_item.json:27
+msgid "promotion"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:780
+#, python-brace-format
+msgid "taken by the template from its variants: {0}"
+msgstr ""
+
+#. Option for the 'Tax Status' (Select) field in DocType 'Shopware Order'
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.json:533
+msgid "tax-free"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:560
+msgid "the product itself"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:372 erpnext_shopware/shopware/link.py:421
+#, python-brace-format
+msgid "{0} (ERPNext: {1}, shop: {2}; the next transfer sends the text from ERPNext)"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:332
+#, python-brace-format
+msgid "{0} (in the shop: {1}; the next transfer renames it in the shop)"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_translation/shopware_translation.py:41
+#, python-brace-format
+msgid "{0} already has a translation into {1}: {2}."
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_order/shopware_order.js:297
+#, python-brace-format
+msgid "{0} differences: {1}"
+msgstr ""
+
+#: erpnext_shopware/shopware/translation.py:136
+#, python-brace-format
+msgid "{0} has no Shopware Translations."
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:562
+#, python-brace-format
+msgid "{0} imported; left out: {1}"
+msgstr ""
+
+#: erpnext_shopware/shopware/link.py:465
+#, python-brace-format
+msgid "{0} imported; options without Item Attribute value: {1}"
+msgstr ""
+
+#: erpnext_shopware/shopware/stock.py:47
+#, python-brace-format
+msgid "{0} products were rejected; the Items show why."
+msgstr ""
+
+#: erpnext_shopware/shopware/item.py:35
+#, python-brace-format
+msgid "{0} requires {1}."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:618
+#, python-brace-format
+msgid "{0} shop {1}, ERPNext {2}"
+msgstr ""
+
+#: erpnext_shopware/shopware/doctype/shopware_translation/shopware_translation.py:20
+#, python-brace-format
+msgid "{0} {1} in language {2} cannot be translated for the shop."
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:455
+#, python-brace-format
+msgid "{0}, cancelled"
+msgstr ""
+
+#: erpnext_shopware/shopware/sales_order.py:457
+#, python-brace-format
+msgid "{0}, draft"
+msgstr ""
+
